@@ -12,12 +12,12 @@ author: Brian Bird
 
 <h2>Nov. 30 through Dec. 6</h2>
 
-| Topics                                  |                                           |
-| --------------------------------------- | ----------------------------------------- |
-| 1. What is AI, Python                   | 6. ANN: Image recognition                 |
-| 2. Constraint solvers                   | 7. Generative AI                          |
-| 3. Classical machine learning: training | 8. Calling the chat completion API        |
-| 4. Classical ML: testing and tuning     | 9. LLM tool use with MCP                  |
+| Topics                                  |                                            |
+| --------------------------------------- | ------------------------------------------ |
+| 1. What is AI, Python                   | 6. ANN: Image recognition                  |
+| 2. Constraint solvers                   | 7. Generative AI                           |
+| 3. Classical machine learning: training | 8. Calling the chat completion API         |
+| 4. Classical ML: testing and tuning     | 9. LLM tool use with MCP                   |
 | 5. More ML + History of AI              | 10. <mark>Social and ethical issues</mark> |
 |                                         | 11. Final project presentation            |
 
@@ -72,6 +72,7 @@ By the end of this week you will:
 
 ## Discussion
 
+- Quiz 8: MCP&mdash;there was a problem with the quiz. I've fixed it and re-opened it with a new due date of 12/6.
 - Do you have any questions or comments about:
   - Lab 8&mdash;the MCP tutorial?
   - Your term project?
@@ -81,6 +82,7 @@ By the end of this week you will:
 
 - Tuesday 12/1
   - Lab 8 code review.
+  
 - Thursday 12/3
   - Lab 8 production version.
 - Friday 12/4
