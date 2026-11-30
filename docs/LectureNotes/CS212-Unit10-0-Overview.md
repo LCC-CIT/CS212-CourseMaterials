@@ -21,6 +21,16 @@ author: Brian Bird
 | 5. More ML + History of AI              | 10. <mark>Social and ethical issues</mark> |
 |                                         | 11. Final project presentation            |
 
+## Thoughts for the Last Week
+
+This is the last week of class and it's time to finish up the term project and the last lab assignment (see the due dates below) as well as study for the final quiz (see the dates the practice final will be open.)
+
+I am still way behind on grading and now that I'm done preparing new course materials and done being sick (I hope), I will be grading like crazy until it's all done. The college's deadline for me to submit grades is Tuesday, Dec. 15, but I hope to be done before then.
+
+Note that the last date to submit any assignments is Dec. 8, Tuesday of next week. No assignments will be accepted after that date.
+
+I hope you all finish well and have enjoyed learning how to use AI. I look forward to seeing all of your term projects!
+
 ## This Week's Learning Objectives
 
 <figure style="float: right; width: 200px; margin: 0 0 1em 1.5em;">
@@ -42,14 +52,15 @@ By the end of this week you will:
 - **Drop-in Winter Reg Fest** on Tuesday, Dec. 1 from 9am&ndash;2pm in Building 1, Admissions 102. Get help with admissions, financial aid, academic advising and registration.
   Plan to arrive before 1pm.
   
-- If you are pursuing the AAS in Software Development, these are the recommended winter courses:
+- **Special Drop-in Reg Fest for CIT**: Thursday, Dec. 3 from 11:00 am to 1:00 pm in building 19, room 226. Students who are pursuing a degree or certificate in the [Computer Information Technology](https://www.lanecc.edu/programs-academics/academic-departments/business-technology-and-trades/computer-information-technology) (CIT) department can meet with an academic advisor, build a personalized academic plan, connect with Financial Aid, and register for winter classes.
   
-  - If you are in the second year of the program:
-    - CS 275, Basic Database SQL  
-      or if you have already taken CS 275: Directed elective CS 213, AI Programming 2
-    - CS 296R, Web Development 2: React (only offered in winter)
-    - CS 206, Co-op Ed: CIT Seminar
-    - CS 246, System Design (only offered in winter)
+- If you are pursuing the AAS in Software Development, and in your second year, these are the recommended winter courses:
+  
+  - CS 275, Basic Database SQL  
+  - CS 213, AI Programming 2. (If you have an opening in your schedule. For example, if you took CS 275 fall term.)
+  - CS 296R, Web Development 2: React (only offered in winter)
+  - CS 206, Co-op Ed: CIT Seminar
+  - CS 246, System Design (only offered in winter)
   
   Relevant links:
   - <a href="https://lanecc.smartcatalogiq.com/en/current/lcc-catalog/programs-of-study/computer-information-technology/software-development-aas" target="_blank">Degree Requirements</a> for AAS in Software Dev
@@ -73,12 +84,16 @@ By the end of this week you will:
 - Thursday 12/3
   - Lab 8 production version.
 - Friday 12/4
-  - Term project beta version.
+  - Term project beta version&mdash;share it with your lab partner
 - Saturday 12/5
   - Term project code review.
+- Sunday 12/6  
+  Quiz 8 (this is last week's quiz that didn't work and was reopened).
 
 **Next week (finals week):**
 
+- Monday 12/5 through Tuesday 12/8
+  - Final Quiz available online.
 - Monday 12/7
   - Term project production version.
 - Tuesday 12/8
@@ -86,7 +101,7 @@ By the end of this week you will:
 
 
 
-![Week 10 F2026-27](D:\Repos\CS212-213-Repos\CS212-CourseMaterials\docs\LectureNotes\Images\Week 10 F2026-27.jpg)
+![Week 10 F2026-27](Images/Week10-F2026-27.jpg)
 
 
 
