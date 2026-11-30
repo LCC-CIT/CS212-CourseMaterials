@@ -72,7 +72,8 @@
       "cell": "C14",
       "commentCell": "E14",
       "type": "run_check",
-      "maxScore": 2
+      "maxScore": 2,
+      "runId": "part1"
     },
     {
       "label": "Uses best practices and good coding style",
@@ -102,16 +103,11 @@
     },
     {
       "label": "No syntax or runtime errors",
-      "type": "lint",
+      "type": "run_check",
       "cell": "C19",
       "maxScore": 1,
       "commentCell": "E19",
-      "severity": "errors",
-      "partId": "part2",
-      "thresholds": {
-        "full": 2,
-        "half": 4
-      }
+      "runId": "part2"
     },
     {
       "label": "Uses best practices and good coding style",
@@ -358,7 +354,29 @@
               "filePattern": "language"
             }
           ]
-        }
+        },
+        "runCheck": [
+          {
+            "id": "part1",
+            "partId": "part1",
+            "timeoutMs": 120000
+          },
+          {
+            "id": "part2",
+            "partId": "part2",
+            "timeoutMs": 120000,
+            "args": [
+              "data/languages/paragraphs"
+            ],
+            "supportFiles": [
+              {
+                "from": "grader_data/languages/paragraphs",
+                "to": "data/languages/paragraphs",
+                "link": true
+              }
+            ]
+          }
+        ]
       }
     },
     "B": {
@@ -534,7 +552,29 @@
               "filePattern": "sentiment|polarity|movie_reviews"
             }
           ]
-        }
+        },
+        "runCheck": [
+          {
+            "id": "part1",
+            "partId": "part1",
+            "timeoutMs": 120000
+          },
+          {
+            "id": "part2",
+            "partId": "part2",
+            "timeoutMs": 240000,
+            "args": [
+              "data/movie_reviews/txt_sentoken"
+            ],
+            "supportFiles": [
+              {
+                "from": "grader_data/movie_reviews/txt_sentoken",
+                "to": "data/movie_reviews/txt_sentoken",
+                "link": true
+              }
+            ]
+          }
+        ]
       }
     },
     "C": {
@@ -710,7 +750,26 @@
               "filePattern": "scaledata|3class"
             }
           ]
-        }
+        },
+        "runCheck": [
+          {
+            "id": "part1",
+            "partId": "part1",
+            "timeoutMs": 120000
+          },
+          {
+            "id": "part2",
+            "partId": "part2",
+            "timeoutMs": 300000,
+            "supportFiles": [
+              {
+                "from": "grader_data/scale/scaledata",
+                "to": "scaledata",
+                "link": true
+              }
+            ]
+          }
+        ]
       }
     }
   },
@@ -925,8 +984,16 @@
       }
     ]
   },
-  "runCheck": {
-    "partId": "part1",
-    "timeoutMs": 120000
-  }
+  "runCheck": [
+    {
+      "id": "part1",
+      "partId": "part1",
+      "timeoutMs": 120000
+    },
+    {
+      "id": "part2",
+      "partId": "part2",
+      "timeoutMs": 300000
+    }
+  ]
 }

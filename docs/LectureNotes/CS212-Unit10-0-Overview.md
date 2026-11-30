@@ -12,14 +12,14 @@ author: Brian Bird
 
 <h2>Nov. 30 through Dec. 6</h2>
 
-| Topics                                  |                                           |
-| --------------------------------------- | ----------------------------------------- |
-| 1. What is AI, Python                   | 6. ANN: Image recognition                 |
-| 2. Constraint solvers                   | 7. Generative AI                          |
-| 3. Classical machine learning: training | 8. Calling the chat completion API        |
-| 4. Classical ML: testing and tuning     | 9. LLM tool use with MCP                  |
+| Topics                                  |                                            |
+| --------------------------------------- | ------------------------------------------ |
+| 1. What is AI, Python                   | 6. ANN: Image recognition                  |
+| 2. Constraint solvers                   | 7. Generative AI                           |
+| 3. Classical machine learning: training | 8. Calling the chat completion API         |
+| 4. Classical ML: testing and tuning     | 9. LLM tool use with MCP                   |
 | 5. More ML + History of AI              | 10. <mark>Social and ethical issues</mark> |
-|                                         | 11. Final project presentation            |
+|                                         | 11. Final quiz, project presentation       |
 
 ## This Week's Learning Objectives
 
@@ -46,7 +46,7 @@ By the end of this week you will:
   
   - If you are in the second year of the program:
     - CS 275, Basic Database SQL  
-      or if you have already taken CS 275: Directed elective CS 213, AI Programming 2
+      or if you have already taken CS 275,  take directed elective CS 213, AI Programming 2
     - CS 296R, Web Development 2: React (only offered in winter)
     - CS 206, Co-op Ed: CIT Seminar
     - CS 246, System Design (only offered in winter)
@@ -61,6 +61,7 @@ By the end of this week you will:
 
 ## Discussion
 
+- Quiz 8: MCP&mdash;there was a problem with the quiz. I've fixed it and re-opened it with a new due date of 12/6.
 - Do you have any questions or comments about:
   - Lab 8&mdash;the MCP tutorial?
   - Your term project?
@@ -70,10 +71,12 @@ By the end of this week you will:
 
 - Tuesday 12/1
   - Lab 8 code review.
+  
 - Thursday 12/3
   - Lab 8 production version.
-- Friday 12/4
-  - Term project beta version.
+  
+  - Term project beta version&mdash;share it with a classmate.
+  
 - Saturday 12/5
   - Term project code review.
 
@@ -86,7 +89,7 @@ By the end of this week you will:
 
 
 
-![Week 10 F2026-27](D:\Repos\CS212-213-Repos\CS212-CourseMaterials\docs\LectureNotes\Images\Week 10 F2026-27.jpg)
+![Week 10 F2026-27](Images\Week 10 F2026-27.jpg)
 
 
 

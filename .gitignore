@@ -211,3 +211,6 @@ __marimo__/
 
 # lychee link checker cache
 .lycheecache
+
+# Datasets downloaded for grading (GradingAssistant runCheck supportFiles)
+GradingAssistant/*/grader_data/
