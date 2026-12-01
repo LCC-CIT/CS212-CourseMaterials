@@ -39,7 +39,7 @@ By the end of this week you will:
 
 <div style="clear: both;"></div>
 
-## Announcements and Discussion
+## Announcements
 
 - **No class on Thursday**: The college will be closed Thursday through Sunday, 11/26&ndash;11/29, for the Thanksgiving holiday.
 
