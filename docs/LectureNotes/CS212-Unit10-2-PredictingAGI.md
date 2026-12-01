@@ -294,7 +294,7 @@ Most predictions are about *when* AGI will arrive. Eliezer Yudkowsky and Nate So
 - **Humans would be in the way.** A superintelligent AI wouldn't need to hate us. If it doesn't care about us, we would be competitors for resources, a threat that might shut it down, or just raw material.
 - **We would lose, and we only get one try.** Just as people can't beat the best chess programs, humanity couldn't outsmart a superintelligent AI. And if it has the wrong goals, there's no chance to learn from the mistake.
 
-The authors call for an international treaty to stop the development of more powerful AI, enforced by monitoring the powerful computer chips used to train it. Many AI researchers think their conclusion is too extreme, but some leading researchers share their concern. Geoffrey Hinton, for example, has estimated a 10% to 20% chance that AI leads to human extinction within 30 years.
+The authors call for an international treaty to stop the development of more powerful AI, enforced by monitoring the powerful computer chips used to train it. Many AI researchers think their conclusion is too extreme, but some leading researchers share their concern. <u>Geoffrey Hinton, for example, has estimated a 10% to 20% chance that AI leads to human extinction within 30 years</u>.
 
 
 ## AI Industry and Thought Leaders on the Future of AI
@@ -304,24 +304,24 @@ Not everyone is as optimistic as Kurzweil. Here's how some of the most influenti
 ### Optimists: AI Will Make the World Much Better
 
 - **Sam Altman**: CEO of OpenAI.  
-  Altman has discussed the potential of AGI to fundamentally alter society, advocating for collaborative efforts to ensure positive outcomes. In his 2025 blog post "The Gentle Singularity," he predicts that superintelligence will arrive gradually and bring a world of abundance.
+  Altman has discussed the potential of AGI to fundamentally alter society, advocating for collaborative efforts to ensure positive outcomes. In his 2025 blog post "The Gentle Singularity," he predicts that superintelligence will arrive gradually and bring a <u>world of abundance</u>.
 - **Bill Gates**: Co-founder of Microsoft, philanthropist.  
-  Gates is optimistic about the future of AI, particularly in its potential to address global challenges like healthcare, education, and inequality. While acknowledging the possibility of the singularity with its radical benefits, he is more focused on AI’s capacity to enhance human capabilities rather than surpass them.
+  Gates is optimistic about the future of AI, particularly in its potential to address global challenges like <u>healthcare, education, and inequality</u>. While acknowledging the possibility of the singularity with its radical benefits, he is more focused on AI’s capacity to enhance human capabilities rather than surpass them.
 - **Peter Diamandis**: Founder of XPRIZE.
-  As co-founder of Singularity University, Diamandis often speaks about the exponential growth of technology leading to transformative changes.
+  As co-founder of Singularity University, Diamandis often speaks about the exponential growth of technology leading to <u>transformative changes</u>.
 - **Marc Andreessen**: Venture capitalist and co-creator of Mosaic, one of the first web browsers.  
-  In his 2023 essay "Why AI Will Save the World," he argues that AI will make everything better and that fears about it are overblown. He opposes most AI regulation.
+  In his 2023 essay "Why AI Will Save the World," he argues that AI will <u>make everything better</u> and that fears about it are overblown. He opposes most AI regulation.
 - **Yann LeCun**: Winner of the 2018 Turing Award, former chief AI scientist at Meta, and founder of the startup AMI Labs.  
-  LeCun says fears that AI will wipe out humanity are nonsense, because we will learn to make AI safe as we build it. He also argues that LLMs will never reach human-level intelligence, and that a different kind of AI, called world models, is needed.
+  LeCun says fears that AI will wipe out humanity are nonsense, because we will learn to make AI safe as we build it. He also argues that LLMs will <u>never reach human-level intelligence</u>, and that a different kind of AI, called <u>world models</u>, is needed.
 
 ### Mixed: Hopeful, but Worried About the Risks
 
 - **Dario Amodei**: Co-founder and CEO of Anthropic, maker of Claude.  
-  In his 2024 essay "Machines of Loving Grace," Amodei describes how AI could compress decades of progress in medicine and science into a few years. But he also warns about serious risks, and in 2025 he estimated there is a 25% chance that things go "really, really badly."
+  In his 2024 essay "Machines of Loving Grace," Amodei describes how AI could <u>compress decades of progress in medicine and science</u> into a few years. But he also warns about serious risks, and in 2025 he estimated there is a <u>25% chance that things go "really, really badly</u>."
 - **Demis Hassabis**: Co-founder and CEO of Google DeepMind. He shared the 2024 Nobel Prize in Chemistry for AlphaFold, which predicts the shapes of proteins.  
-  Hassabis believes AI could help cure diseases and solve problems like climate change, but he calls for international cooperation and safety standards before AGI arrives.
+  Hassabis believes AI could help <u>cure diseases and solve problems like climate change</u>, but he calls for international cooperation and safety standards before AGI arrives.
 - **Elon Musk**: CEO of Tesla and SpaceX, and co-founder of Neuralink. In 2026, his AI company, xAI (maker of Grok), merged into SpaceX and is now called SpaceXAI.  
-  Musk is more cautious than Kurzweil; he has expressed concerns about advanced AI and the need for regulations to prevent its misuse. He has estimated a 10% to 20% chance that AI goes badly for humanity, while still building AI himself. He acknowledges the transformative potential of AI and supports human-AI symbiosis through his Neuralink project.
+  Musk is more cautious than Kurzweil; he has expressed concerns about advanced AI and the need for regulations to prevent its misuse. He has estimated a <u>10% to 20% chance that AI goes badly</u> for humanity, while still building AI himself. He acknowledges the <u>transformative potential of AI</u> and supports human-AI symbiosis through his Neuralink project.
 - **Nick Bostrom**: Philosopher and former director of the Future of Humanity Institute at Oxford University (closed in 2024).  
   As author of *Superintelligence: Paths, Dangers, Strategies* (2014), Bostrom examines the risks and opportunities of superintelligent AI, advocating for ethical considerations in its development. His later book, *Deep Utopia* (2024), looks at what life could be like if AI goes well.
 
