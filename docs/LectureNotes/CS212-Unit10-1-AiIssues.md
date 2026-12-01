@@ -22,7 +22,7 @@ author: Brian Bird
 - New business and job opportunities
 - New discoveries in science and medical fields
 - Learning resource in education (as a tutor)
-- Improved cybersecurity, law enforcement
+- Improved cybersecurity
 - Empowerment for less privileged people (can generate content without high cost)
 - Companionship for elderly or lonely people (a benefit touted by some, but questionable)
 - AI used for defense and law enforcement
@@ -39,7 +39,7 @@ author: Brian Bird
 - Spreading false information, deep fakes
 - Used for phishing and cyberattacks
 - Military and police abuse
-- Humans loosing control of AI
+- Humans losing control of AI
 
 
 
@@ -50,53 +50,63 @@ We can take steps now to steer the course AI takes to direct it toward good inst
 ### By Individuals
 
 - We vote with our fingers. By using an AI platform we promote it. Choose the ones that are more ethically trained, environmentally sustainable and responsibly managed. 
-- None of the big four AI systems are profitable yet, as they find ways to monetize their AI, users will have leverage to influence by choosing what they use.
+- Most AI companies aren't making a profit from AI yet. As they find ways to monetize their AI, users will have leverage to influence them by choosing what they use.
 - Use AI in responsible ways. 
   - Don't become over-reliant on it.
-  - Don't use it without attribution (don't pass of AI creations as original human work).
+  - Don't use it without attribution (don't pass off AI creations as original human work).
   - Don't use it to create inappropriate content.
   - Protect private data (be careful what you put into prompts or RAG data stores)
 
 ### By Organizations
 
-There are four companies that currently dominate the generative AI market with their LLMs:
+#### Who Makes the AI Models?
 
-- ChatGPT by OpenAI which is partnered with both Microsoft and Apple
-- Gemini by Google
-- Llama by Meta, Facebook, Instagram and What's App's parent company
-- Claude by Anthropic which is partnered with Amazon
+**Frontier model companies** make the most capable models. You can only use their models through their apps or APIs (the model weights are kept secret).
+
+| Company                                 | Models  | Country |
+| --------------------------------------- | ------- | ------- |
+| OpenAI (partnered with Microsoft)       | GPT (used in ChatGPT) | U.S. |
+| Google DeepMind                         | Gemini  | U.S.    |
+| Anthropic (partnered with Amazon and Google) | Claude | U.S. |
+| SpaceXAI (formerly xAI, now part of SpaceX) | Grok | U.S.   |
+| Meta (parent of Facebook, Instagram and WhatsApp) | Muse (replacing Llama) | U.S. |
+| ByteDance (parent of TikTok)            | Doubao  | China   |
+
+**Open-weight model companies** publish their model weights so anyone can download a model and run it on their own computer or server. Open-weight models are usually a few months behind the frontier models in capability, but the gap has been shrinking.
+
+| Company                    | Models                  | Country |
+| -------------------------- | ----------------------- | ------- |
+| DeepSeek                   | DeepSeek                | China   |
+| Alibaba                    | Qwen                    | China   |
+| Moonshot AI                | Kimi                    | China   |
+| Zhipu AI (Z.ai)            | GLM                     | China   |
+| Mistral AI                 | Mistral                 | France  |
+| Meta                       | Llama (older models, still widely used) | U.S. |
+| Google                     | Gemma (small models)    | U.S.    |
+| OpenAI                     | gpt-oss                 | U.S.    |
+
+Many of the best open-weight models now come from China. Some U.S. companies and governments won't use them because of security concerns, but many developers do because they are free and can run on their own hardware.
 
 #### Organizations that create AI
 
-- None of the big four LLMs have been certified as being fairly trained.
+- None of the major frontier models have been certified as being [fairly trained](https://www.fairlytrained.org/).
+- Training on copyrighted work is being fought out in court. In 2025, Anthropic agreed to pay $1.5 billion to settle a lawsuit by authors whose pirated books were used to train Claude ([Bartz v. Anthropic](https://en.wikipedia.org/wiki/Bartz_v._Anthropic)).
 - All of these companies claim to be implementing safeguards to keep AI "safe" and to deploy it "responsibly", but there have been allegations that they all have been too hasty in rolling out their systems.
 
 #### Organizations that use AI
 
-Establish policies so that employees have guidance on safe and beneficial use of AI. Here's an example of areas being addressed by the LCC AiTF:
+Establish policies so that employees have guidance on safe and beneficial use of AI. For example, the LCC AI Task Force is working on:
 
-- Intentional incorporation of AI in the classroom.
-  Use AI as a teaching aid and teach students how to use it in ways that don't "short-circuit" their learning.
-
-- Safeguarding academic integrity. 
-  Prevent cheating and promote transparency by identifying AI created work.
-
-- Keeping data secure in light of new technologies.  
-  Protect private data from being used for training, RAG, or incorporation into prompts
-
-- Addressing pedagogy and student assessment.  
-  Look for positive uses in these areas.
-
-- Exploring new academic programming and fields of study that include AI technologies.  
-  Add new courses, certificates, or degrees.
-
-- Keeping abreast of developments of AI and responses of other community colleges and higher education institutions, including accrediting bodies, or in other words, develop an expertise in the area of AI.
-
-- Ensuring and promoting equity, diversity, and inclusion in this new technological landscape and specifically utilizing Lane’s Equity Lens in all deliberations.
+- Using AI in the classroom in ways that don't "short-circuit" student learning.
+- Safeguarding academic integrity by identifying AI-created work.
+- Keeping private data from being used for training, RAG, or in prompts.
+- Adding new courses, certificates, or degrees that include AI.
 
 ### By Governments
 
 - Establish laws to regulate AI. It's not sufficient to have AI companies regulate themselves.
+  - The [EU AI Act](https://artificialintelligenceact.eu/implementation-timeline/) is the most comprehensive AI law so far. Its rules are being phased in from 2025 through 2027, and they apply to any company that offers AI systems in the EU, including U.S. companies.
+  - The U.S. has no comprehensive federal AI law. Some states, like California and Colorado, have passed their own AI laws.
 - Use AI in responsible ways. Limit its use by the military and police
 
 
@@ -109,7 +119,7 @@ Establish policies so that employees have guidance on safe and beneficial use of
 
 [Regulation of Artificial Intelligence](https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence)&mdash;Wikipedia
 
-[Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence](https://bidenwhitehouse.archives.gov/briefing-room/presidential-actions/2023/10/30/executive-order-on-the-safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence/)&mdash;White House, 2023.
+[Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence](https://bidenwhitehouse.archives.gov/briefing-room/presidential-actions/2023/10/30/executive-order-on-the-safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence/)&mdash;White House, 2023. (This order was revoked on Jan. 20, 2025.)
 
 ### Web Sites
 
@@ -121,7 +131,7 @@ Establish policies so that employees have guidance on safe and beneficial use of
 
 
 
-*GPT-4 and GPT-4o (2024) were used to draft parts of these notes.*
+*GPT-4 and GPT-4o (2024) were used to draft parts of these notes and Claude Opus 5.5 for revisions.*
 
 ---
 
