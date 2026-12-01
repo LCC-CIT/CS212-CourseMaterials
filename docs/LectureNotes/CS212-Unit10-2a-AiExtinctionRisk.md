@@ -23,7 +23,11 @@ Not everyone agrees. In 2025, Eliezer Yudkowsky and Nate Soares published *If An
 ### About the Authors
 
 - **Eliezer Yudkowsky** co-founded the Machine Intelligence Research Institute (MIRI) in 2000. He has been warning about the dangers of superhuman AI for over 20 years, long before ChatGPT.
+  - **Education**: Yudkowsky is self-taught. He didn't attend high school or college, and he learned what he knows from books and his own study.
+  - **Reputation**: He is one of the founders of the field of AI safety, and the online community he started, LessWrong, helped spread concern about AI risk among tech workers and researchers. TIME named him one of the 100 most influential people in AI in 2023, and in a 2023 op-ed for TIME he called for shutting down advanced AI development entirely. Even Sam Altman has said Yudkowsky did more than anyone to get people interested in building AGI (which is the opposite of what Yudkowsky wanted). Critics point out that he has no formal training and has published little peer-reviewed research, and many see his views as extreme.
 - **Nate Soares** is the president of MIRI. Before that, he was a software engineer at Microsoft and Google.
+  - **Education**: Soares has a bachelor's degree in computer science and economics from George Washington University (2011).
+  - **Reputation**: He is respected in the AI safety community for his research on how to make AI systems that can be safely corrected or shut down, but like Yudkowsky, he is better known for his warnings than for academic research.
 
 ## Why They Think Superhuman AI Would Kill Us
 
@@ -88,6 +92,22 @@ Reviewers agreed that the book is clearly written, but many weren't convinced by
 - **Supporters** called it an important book. Science journalist Anjana Ahuja found it "chillingly plausible."
 - **Critics** said the authors don't do enough to support some of their key assumptions, like the idea that an AI would rapidly improve itself until it is far smarter than humans. They also said the treaty and chip limits aren't realistic, and that enforcing them could start the very conflicts the treaty is supposed to prevent.
 
+### Reactions from Thought Leaders
+
+Many well-known people [endorsed the book](https://ifanyonebuildsit.com/praise), including some who aren't usually associated with AI doom:
+
+- **Max Tegmark** (MIT physicist) called it the most important book of the decade, and described the race to build superhuman AI as a suicide race.
+- **Yoshua Bengio** (Turing Award winner) said it raises critical risks and questions that we can't afford to ignore.
+- **Ben Bernanke** (Nobel Prize-winning economist and former chair of the Federal Reserve) called it a clear and compelling account of the risks that advanced AI could pose.
+- **Bruce Schneier** (security expert), **George Church** (Harvard geneticist), **Vitalik Buterin** (co-founder of Ethereum), and **Emmett Shear** (briefly the interim CEO of OpenAI in 2023) also endorsed it, along with celebrities like Stephen Fry and Mark Ruffalo.
+
+Other experts were critical:
+
+- **Gary Marcus** (AI researcher) said the book's argument is deeply flawed and that superhuman AI is not nearly as worrying as the authors claim, though he agrees AI needs strong regulation.
+- **Adam Becker** (science writer, *The Atlantic*) said the authors are sincere but just wrong.
+- **Clara Collier** (editor of *Asterisk* magazine, which often covers AI safety) said the book is a step backward from the authors' earlier work because it doesn't explain its key assumptions.
+- **Steven Levy** (*Wired*) said the book's story sounds too bizarre to be true, but admitted he can't be sure the authors are wrong.
+
 ## Other Thought Leaders Who Share These Concerns
 
 Yudkowsky and Soares are at the extreme end, but many AI leaders believe that superhuman AI could, at least possibly, lead to human extinction:
@@ -102,6 +122,18 @@ AI company leaders have also signed public warnings:
 
 - **2023**: In the [Statement on AI Risk](https://safe.ai/work/statement-on-ai-risk), hundreds of AI researchers and the CEOs of OpenAI (Sam Altman), Google DeepMind (Demis Hassabis), and Anthropic (Dario Amodei) said that reducing the risk of extinction from AI should be a global priority, alongside pandemics and nuclear war.
 - **2025**: The [Statement on Superintelligence](https://superintelligence-statement.org/) called for a ban on developing superintelligence until scientists agree it can be done safely and the public supports it. It was signed by Hinton, Bengio, Russell, and many others, including Apple co-founder Steve Wozniak.
+
+### Researchers Inside AI Companies Speak Out (2026)
+
+In September 2026, several AI safety researchers who work at the leading AI companies publicly said they think there is a real chance AI will kill everyone:
+
+- **Mikita Balesni**, a safety researcher at OpenAI, posted that he believes there is more than a 10% chance that AI will kill all humans.
+- **Evan Hubinger**, an alignment researcher at Anthropic, posted that he sees more than a 10% chance that AI could kill all humans within the next ten years. He posted this after a colleague quit, accusing AI companies of gambling with our lives.
+- **Neel Nanda**, a research scientist at Google DeepMind, said he believes there is at least a 10% chance that AI leads to human extinction.
+
+In October 2026, OpenAI fired Balesni and two other safety researchers, **Tomek Korbak** and **Jasmine Wang**, who had also spoken out about safety in September. OpenAI said the three had shared sensitive company information with an outside AI safety organization, and that firing them had nothing to do with their safety concerns. The researchers disagreed, saying they never shared company secrets, and warned that the firings would make other employees afraid to speak up.
+
+These researchers are not outsiders like Yudkowsky. They build and test the most advanced AI systems, which is why their warnings made the news.
 
 ## Those Who Disagree
 
@@ -126,6 +158,12 @@ Many critics also argue that focusing on extinction distracts from the real harm
 [Existential risk from artificial intelligence](https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence)&mdash;Wikipedia.
 
 [Statement on AI Risk](https://safe.ai/work/statement-on-ai-risk)&mdash;Center for AI Safety, 2023.
+
+[Praise for If Anyone Builds It, Everyone Dies](https://ifanyonebuildsit.com/praise)&mdash;Endorsements collected on the book's website.
+
+[Experts weigh in as researcher says AI has more than 10% chance of 'killing all humans'](https://www.cnbc.com/2026/09/09/anthropic-researcher-quits-ai-safety.html)&mdash;CNBC, Sept. 9, 2026.
+
+[OpenAI denies researchers were fired for speaking out about AI concerns](https://www.cnbc.com/2026/10/09/openai-fired-researchers-ai-concerns.html)&mdash;CNBC, Oct. 9, 2026.
 
 [Statement on Superintelligence](https://superintelligence-statement.org/)&mdash;Future of Life Institute, 2025.
 

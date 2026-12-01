@@ -152,7 +152,7 @@ Estimating the computing power of the human brain in terms of Tera Operations pe
 
 #### Context with Modern AI Hardware
 
-- NVIDIA’s B200 GPU, widely used in AI data centers today, can perform about 4,500 TOPs (using 8-bit numbers) for specialized tasks like deep learning, but it uses about 1,000 watts of power. An older GPU, the A100 (2020), performs about 600 TOPs using 400 watts. GPUs are still far behind the brain in terms of generality and efficiency.
+- NVIDIA’s B200 GPU, widely used in AI data centers today, can perform about 4,500 TOPs (using 8-bit numbers) for specialized tasks like deep learning, but it uses about 1,000 watts of power. GPUs are still far behind the brain in terms of generality and efficiency.
 - The fastest supercomputers, such as El Capitan, reach more than an exaflop (10<sup>18</sup> operations per second), but they use tens of megawatts of power, compared to the brain's 20 watts.
 
 #### Conclusion: Brain vs. AI Hardware
@@ -180,6 +180,8 @@ While the human brain’s estimated computing power is often cited as 1,000–10
 [Nvidia's next-gen AI GPU revealed: Blackwell B200 GPU delivers up to 20 petaflops of compute](https://www.tomshardware.com/pc-components/gpus/nvidias-next-gen-ai-gpu-revealed-blackwell-b200-gpu-delivers-up-to-20-petaflops-of-compute-and-massive-improvements-over-hopper-h100)&mdash;Tom's Hardware, 2024.
 
 [AMD's Zen 5 chips pack in 8.315 billion transistors per compute die, a 28% increase in density](https://www.tomshardware.com/pc-components/cpus/amds-zen-5-chips-pack-in-8315-billion-transistors-per-compute-die-a-28-increase-in-density)&mdash;Tom's Hardware, 2024.
+
+
 
 *GPT-4 and GPT-4o were used to draft parts of these notes and Claude Opus 5.5 for revisions.*
 
