@@ -16,15 +16,31 @@ author: Brian Bird
 
 ## What Is AGI?
 
-**Artificial general intelligence (AGI)** is AI that can do most of the thinking work that people can do, as well as people can do it. Today's AI is very good at some tasks (writing code, answering questions, playing chess) and surprisingly bad at others. For example, today's AI:
+**Artificial general intelligence (AGI)** is AI that can do most of the thinking work that people can do and do it as well as (or better than) people can. Today's AI is very good at some tasks (writing code, answering questions, playing chess) and surprisingly bad at others. For example, today's AI:
 
 - Can't keep learning from experience the way people do. Once a model is trained, it doesn't remember what it learned from one conversation to the next unless it's given notes to read.
+
 - Makes things up (hallucinates) and often doesn't know when it's wrong.
-- Struggles with puzzles that are new to it, even ones a child could solve after seeing a couple of examples.
+
+- Has struggled with puzzles that are new to it, even ones a child could solve after seeing a couple of examples.  
+  For example, the [ARC-AGI](https://arcprize.org/) puzzles show a few pairs of before-and-after grids, like the one below, and you have to figure out the rule and apply it to a new grid. Here the rule is "fill the inside of each closed shape," but every ARC-AGI puzzle uses a different rule. People can usually figure out the rules quickly, but AI models had a much harder time. When ARC-AGI-2 came out in 2025, the best AI models solved less than 5% of its puzzles. By late 2026, the best models solved over 90%, but it cost them thousands of dollars of computing time. A newer, harder version, ARC-AGI-3, uses interactive games. You can [try the puzzles yourself](https://arcprize.org/play).
+
+  ```
+  Before        After
+  . . . . .     . . . . .
+  . X X X .     . X X X .
+  . X . X .     . X O X .
+  . X X X .     . X X X .
+  . . . . .     . . . . .
+  ```
+
 - Has trouble with long projects that take many steps over days or weeks, without a person checking its work.
+
 - Can't reliably do most physical tasks in the real world, like cleaning up a messy kitchen or fixing a leaky faucet. AI-powered robots are far behind chatbots.
 
 AGI would be good at nearly all of the tasks people can do, including learning new tasks on its own.
+
+### Differing Definitions of AGI
 
 There is no single agreed-on definition. Here are a few that are often cited:
 
@@ -41,7 +57,7 @@ There is no single agreed-on definition. Here are a few that are often cited:
 
   By this scale, today's chatbots are "Emerging AGI": they can do a very wide range of tasks, but not yet as well as most skilled people.
 
-### Related Terms
+#### Related Terms
 
 - **Artificial superintelligence (ASI)**, or just **superintelligence**: AI that is far smarter than the best humans in nearly every area. This is the term AI companies are using more and more as their long-term goal. For example, Meta named its AI research group Meta Superintelligence Labs in 2025.
 - **The Singularity**: Ray Kurzweil's term for the point when AI becomes smarter than humans and technology starts to advance so fast that we can't predict what comes after.
@@ -64,14 +80,24 @@ One way to compare AI with the human brain is by raw computing speed: how many o
 1. Neural Activity Basis:
    - The brain has roughly 86 billion neurons, each with an average of 1,000 to 10,000 synaptic connections.
    - Neurons communicate through electrical and chemical signals, firing at rates ranging from 0.1 to 200 Hz.
-   - Researchers estimate the brain performs about 10<sup>15</sup> to 10<sup>17</sup> operations per second (1 to 100 peta operations per second, or PetaOps).
+   - Researchers' estimates range from about 10<sup>13</sup> to 10<sup>17</sup> operations per second. A detailed 2020 report by Joe Carlsmith for Open Philanthropy concluded that about 10<sup>15</sup> operations per second (1 peta operation per second, or PetaOp) is probably enough to match the brain.
 2. Energy Efficiency:
    - The human brain uses about 20 watts of power, making it incredibly energy-efficient compared to current computers.
    - Equivalent digital systems today require far more energy to approach even a fraction of the brain’s capability.
 3. Translation to TOPs:
-   - To express this in terms of tera operations per second, the brain’s performance is estimated to be between 1,000 TOPs and 100,000 TOPs.
+   - To express this in terms of tera operations per second, the best guess for the brain’s performance is about 1,000 TOPs, though it could be as high as 100,000 TOPs.
 
 #### Challenges in Precise Estimation
+
+The estimates cover a wide range because they multiply together several numbers that are each uncertain:
+
+- **The number of synapses**: 86 billion neurons with 1,000 to 10,000 connections each is roughly 100 trillion to 860 trillion synapses.
+- **How often neurons fire**: Neurons *can* fire up to about 200 times a second, but on average most fire only about once a second or less. The brain doesn't have enough energy to run all its neurons at full speed.
+- **How much computing each synapse event is worth**: If each signal crossing a synapse counts as one operation, you get the low end of the range. If the chemistry inside synapses and neurons does important computing too, each event could be worth many operations.
+
+This is why the high end of the range isn't a good estimate. It assumes that neurons fire much more often than they really do, and that each synapse event needs many operations.
+
+Other challenges:
 
 - Different Architectures:
   Biological neurons and digital processors operate fundamentally differently. The brain excels at massively parallel processing, pattern recognition, and adaptability, while computers are optimized for linear and high-speed calculations.
@@ -85,7 +111,7 @@ One way to compare AI with the human brain is by raw computing speed: how many o
 
 #### Conclusion: Brain vs. AI Hardware
 
-While the human brain’s estimated computing power is often cited as 1,000–100,000 TOPs, its qualitative capabilities, adaptability, and energy efficiency far surpass those of current artificial systems. These differences highlight the significant challenges in replicating human cognition through AI.
+The human brain’s computing power is probably about 1,000 TOPs, and possibly up to 100,000 TOPs. By the best guess, a single B200 GPU already matches the brain’s raw computing speed, which shows that raw speed isn’t what’s holding AI back. The brain’s qualitative capabilities, adaptability, and energy efficiency far surpass those of current artificial systems. These differences highlight the significant challenges in replicating human cognition through AI.
 
 ### Training Compute and Model Size
 
@@ -152,6 +178,17 @@ A **benchmark** is a standard set of test questions or tasks. Every model takes 
 | [SWE-bench Verified](https://www.swebench.com/) (2024) | Fixing real bugs from real open-source Python projects on GitHub |
 | [ARC-AGI](https://arcprize.org/) (2019&ndash;2026) | Visual puzzles that are easy for people but hard for AI, testing whether AI can learn new skills from a few examples |
 
+Here are some recent scores for the top models from three leading AI companies (as of late 2026):
+
+| Benchmark | Claude Fable 5.2 (Anthropic) | GPT-6.2 Astra (OpenAI) | Gemini 4 Carbon (Google) |
+| --------- | ---------------------------- | ---------------------- | ------------------------ |
+| GPQA Diamond | Not reported | [97.0%](https://deploymentsafety.openai.com/gpt-6-2-astra-sol) | Not reported |
+| Humanity's Last Exam (with tools) | [74.2%](https://www.anthropic.com/claude-fable-and-mythos-5-2) | Not reported | Not reported |
+| FrontierSWE v2 (coding tasks done by an AI agent) | [69.9%](https://www.anthropic.com/claude-fable-and-mythos-5-2) | Not reported | [61.2%](https://deepmind.google/models/gemini/) |
+| ARC-AGI-2 (tested by the ARC Prize Foundation) | [93.8%](https://arcprize.org/results/anthropic-claude-fable-5-2) | [95.8%](https://arcprize.org/results/openai-gpt-6-2-astra) | [94.2%](https://arcprize.org/results/google-gemini-4-carbon) |
+
+Notice that only ARC-AGI-2 has scores for all three models, and it's the only one tested by an independent organization. The other scores were reported by the AI companies themselves, and each company chooses which benchmarks to report. Older benchmarks like MMLU aren't reported at all anymore, because every top model gets nearly all of the questions right.
+
 Benchmarks have some problems:
 
 - **Saturation**: AI improves so quickly that benchmarks get "used up." When MMLU came out in 2020, the best model scored about 44%. Within a few years, top models scored over 90%, so MMLU can no longer tell them apart. That's why harder benchmarks, like Humanity's Last Exam, keep being created.
@@ -174,6 +211,25 @@ These measures connect most directly to definitions of AGI like OpenAI's, which 
 ### The Turing Test
 
 In 1950, Alan Turing proposed that if a person chatting by text can't tell a computer from a human, the computer should be considered intelligent. In 2025, researchers at UC San Diego found that [people chatting with GPT-4.5 judged it to be human 73% of the time](https://arxiv.org/abs/2503.23674), more often than they picked the real human. Most AI researchers don't think passing the Turing test means AI has reached AGI, though. Being able to sound human is not the same as being able to do what humans can do.
+
+### Summary: Comparing the Measures
+
+This table compares estimates for the human brain with the most capable AI models as of late 2026. The top AI model is **Anthropic's Claude Fable 5.2** (released November 2026), the public version of the model Anthropic calls Claude Mythos 5.2 (which has fewer safeguards and is only available to approved organizations). Where Fable 5.2 hasn't been measured, the table uses the best model that has.
+
+| Measure | Human brain (estimate) | Top AI model (late 2026) |
+| ------- | ---------------------- | ------------------------ |
+| Computing power (TOPs) | About 1,000 TOPs (best guess), possibly up to 100,000 TOPs, using about 20 watts | Not disclosed. Estimate: training uses 100,000 or more GPUs, roughly 500 million TOPs in total. Running one copy of a model takes a server of about 8 GPUs, roughly 36,000 TOPs (a single B200 GPU does about 4,500 TOPs using about 1,000 watts). |
+| Training compute | About 10<sup>24</sup> operations (possibly up to 10<sup>26</sup>) to "train" a brain over the first 20 years of life[^brain-train] | Not disclosed. Estimate: about 10<sup>27</sup> FLOP. Epoch AI estimates that OpenAI's GPT-6 Astra (2026) used about 9 x 10<sup>26</sup> FLOP, the largest known training run. |
+| Parameters | About 100 trillion to 860 trillion synapses (connections between neurons) | Not disclosed. Estimate: roughly 1 trillion to 5 trillion parameters, though outside estimates vary widely. The largest open-weight models, whose sizes are published, have more than 1 trillion. |
+| Perplexity | People are worse at predicting the next word than even small LLMs. When guessing the next token, people were right 29% of the time, compared to 56% for GPT-3 ([Shlegeris et al., 2022](https://arxiv.org/abs/2212.11281)). | Not published by AI companies. Estimate: in the single digits on typical web text. For comparison, a 6-billion-parameter model from 2021 (GPT-J) had a perplexity of about 12.5 on a large collection of web and book text (the Pile). |
+| Benchmarks | GPQA Diamond: PhD experts score about 65% in their own field. ARC-AGI-2: every puzzle was solved by at least two people in two tries or less. | Humanity's Last Exam (with tools): 74.2% (Fable 5.2). ARC-AGI-2: 93.8% (Fable 5.2) and 95.8% (GPT-6.2 Astra). ARC-AGI-3: 81.2% (Fable 5.2). |
+| Human preference | Not applicable | Elo rating of about 1,530 (Google's Gemini 4 Carbon led LMArena in November 2026). The leader changes every few weeks. |
+| Real-world tasks (METR time horizon) | Human experts are the yardstick. METR has skilled professionals do each task and records how long it takes them, from seconds to days. People can also complete projects that take weeks or months. | About 27 hours (late 2026): the best models succeed about half the time on programming tasks that take a skilled human expert about 27 hours to do.[^time-horizon] This doubles about every 3.6 months. |
+| Turing test | In the 2025 study, when paired with GPT-4.5, the real human was picked as the human only 27% of the time | GPT-4.5 was picked as the human 73% of the time |
+
+[^brain-train]: This is a rough calculation: about 10<sup>15</sup> operations per second (possibly up to 10<sup>17</sup>) times about 630 million seconds in 20 years.
+
+[^time-horizon]: The *time horizon* is the length of task, measured by how long it takes a human expert, that an AI can complete successfully half of the time. The 27 hours is how long the task takes a *person*, not the AI, which usually finishes much faster. The AI succeeds more often on shorter tasks and less often on longer ones, and its time horizon for succeeding 80% of the time is much shorter. These tasks are mostly software tasks whose results can be checked automatically, so they don't cover all kinds of work.
 
 ## Exponential Growth
 
@@ -294,11 +350,21 @@ Not everyone is as optimistic as Kurzweil. Here's how some of the most influenti
 
 ### Measuring AI Capability
 
+[How Much Computational Power Does It Take to Match the Human Brain?](https://www.openphilanthropy.org/research/how-much-computational-power-does-it-take-to-match-the-human-brain/)&mdash;Joe Carlsmith, Open Philanthropy, 2020.
+
 [Perplexity](https://en.wikipedia.org/wiki/Perplexity)&mdash;Wikipedia.
+
+[Language Models Are Better Than Humans at Next-Token Prediction](https://arxiv.org/abs/2212.11281)&mdash;Buck Shlegeris et al., 2022.
+
+[ARC Prize Leaderboard](https://arcprize.org/leaderboard)&mdash;ARC Prize Foundation.
+
+[Claude Fable 5.2](https://www.anthropic.com/claude/fable)&mdash;Anthropic, 2026. Benchmark results for the top model in the summary table.
 
 [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361)&mdash;Jared Kaplan et al., OpenAI, 2020.
 
 [Machine Learning Trends](https://epoch.ai/trends)&mdash;Epoch AI.
+
+[Data on AI Models](https://epoch.ai/data/ai-models)&mdash;Epoch AI. Training compute estimates for notable models.
 
 [Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556)&mdash;Jordan Hoffmann et al., DeepMind, 2022.
 
