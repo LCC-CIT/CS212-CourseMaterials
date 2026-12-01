@@ -80,9 +80,6 @@ By the end of this week you will:
 
 ## Things to Do This Week
 
-- Tuesday 12/1
-  - Lab 8 code review.
-  
 - Thursday 12/3
   - Lab 8 production version.
 - Friday 12/4
