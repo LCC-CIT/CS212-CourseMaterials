@@ -92,7 +92,7 @@ One way to compare AI with the human brain is by raw computing speed: how many o
 The estimates cover a wide range because they multiply together several numbers that are each uncertain:
 
 - **The number of synapses**: 86 billion neurons with 1,000 to 10,000 connections each is roughly 100 trillion to 860 trillion synapses.
-- **How often neurons fire**: Neurons *can* fire up to about 200 times a second, but on average most fire only about once a second or less. The brain doesn't have enough energy to run all its neurons at full speed.
+- **How often neurons fire**: Neurons *can* fire up to about 200 times a second, but on average most fire only about once a second or less. The brain doesn't have enough energy to run all its neurons at full speed. In fact, the brain's energy budget means that only about 1% of the neurons in the cortex can be highly active at the same time ([Lennie, 2003](https://doi.org/10.1016/S0960-9822%2803%2900135-0)).
 - **How much computing each synapse event is worth**: If each signal crossing a synapse counts as one operation, you get the low end of the range. If the chemistry inside synapses and neurons does important computing too, each event could be worth many operations.
 
 This is why the high end of the range isn't a good estimate. It assumes that neurons fire much more often than they really do, and that each synapse event needs many operations.
@@ -107,7 +107,7 @@ Other challenges:
 #### Context with Modern AI Hardware
 
 - NVIDIA’s B200 GPU, widely used in AI data centers today, can perform about 4,500 TOPs (using 8-bit numbers) for specialized tasks like deep learning, but it uses about 1,000 watts of power. GPUs are still far behind the brain in terms of generality and efficiency.
-- The fastest supercomputers, such as El Capitan, reach more than an exaflop (10<sup>18</sup> operations per second), but they use tens of megawatts of power, compared to the brain's 20 watts.
+- The fastest supercomputers, such as El Capitan, reach more than an exaflop (10<sup>18</sup> operations per second), but they use tens of megawatts of power, compared to the brain's 20 watts. El Capitan is owned by the U.S. Department of Energy and is at Lawrence Livermore National Laboratory in Livermore, California, where it is used mainly for nuclear weapons research.
 
 #### Conclusion: Brain vs. AI Hardware
 
@@ -122,9 +122,13 @@ Two other common measures describe how big a model is:
 
 Researchers discovered **scaling laws** ([Kaplan et al., 2020](https://arxiv.org/abs/2001.08361)): when you train a bigger model on more data with more compute, its performance gets better in a predictable way. This is a big reason why AI companies are building such huge data centers, and why many people expect AI to keep improving.
 
-But scaling has **diminishing returns**. Each time you multiply the training compute by 10, the model improves by about the same *amount*, so every step forward costs about 10 times as much as the last one. There are other limits too:
+But scaling has **diminishing returns**. Making a model 10 times better takes far more than 10 times the compute. Instead, each time you multiply the training compute by 10, the model gets better by only about the same fixed *amount*. For example, suppose 10 times more compute lowers the model's error by one step. To get the next step of the same size, you need 100 times the original compute, and the step after that needs 1,000 times. Each step forward costs about 10 times as much as the last one. There are other limits too:
 
-- **Data**: Bigger models need more training data. Researchers found that many early LLMs were too big for the amount of data they were trained on, and that a smaller model trained on more data can do better for the same cost ([Hoffmann et al., 2022](https://arxiv.org/abs/2203.15556)). But AI companies have already used most of the high-quality text on the internet, and [Epoch AI estimates](https://arxiv.org/abs/2211.04325) that the supply of public human-written text will be used up sometime between 2026 and 2032.
+- **Data**: Bigger models need more training data. Researchers found that many early LLMs were too big for the amount of data they were trained on, and that a smaller model trained on more data can do better for the same cost ([Hoffmann et al., 2022](https://arxiv.org/abs/2203.15556)). But AI companies have already used most of the high-quality text on the internet, and [Epoch AI estimates](https://arxiv.org/abs/2211.04325) that the supply of public human-written text will be used up sometime between 2026 and 2032.  
+  When there isn't enough new text, AI companies try other ways to get training data:
+  - **Reuse the same data**: Training on the same text a few times works almost as well as using new text, but repeating it many more times helps less and less ([Muennighoff et al., 2023](https://arxiv.org/abs/2305.16264)).
+  - **Use other kinds of data**: Images, video, audio, and private data that isn't on the public web, such as books, news archives, and other content that AI companies pay to license.
+  - **Synthetic data**: Text written by AI models, such as practice problems with worked solutions. This can work well when the answers can be checked (like math or code). But if models are trained over and over on text from other models, without enough real human text mixed in, they can get worse, a problem called *model collapse* ([Shumailov et al., 2024](https://www.nature.com/articles/s41586-024-07566-y)).
 - **Cost and power**: Training the largest models costs billions of dollars and needs as much electricity as a small city.
 
 Because of these limits, AI companies have turned to other ways to make models smarter, not just bigger. For example, *reasoning models* (starting with OpenAI's o1 in 2024) spend more computing time "thinking" through a problem step by step before they answer, and they are trained with reinforcement learning to solve problems that have clear right answers, like math and coding problems.
@@ -352,6 +356,8 @@ Not everyone is as optimistic as Kurzweil. Here's how some of the most influenti
 
 [How Much Computational Power Does It Take to Match the Human Brain?](https://www.openphilanthropy.org/research/how-much-computational-power-does-it-take-to-match-the-human-brain/)&mdash;Joe Carlsmith, Open Philanthropy, 2020.
 
+[The Cost of Cortical Computation](https://doi.org/10.1016/S0960-9822%2803%2900135-0)&mdash;Peter Lennie, *Current Biology*, 2003.
+
 [Perplexity](https://en.wikipedia.org/wiki/Perplexity)&mdash;Wikipedia.
 
 [Language Models Are Better Than Humans at Next-Token Prediction](https://arxiv.org/abs/2212.11281)&mdash;Buck Shlegeris et al., 2022.
@@ -369,6 +375,10 @@ Not everyone is as optimistic as Kurzweil. Here's how some of the most influenti
 [Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556)&mdash;Jordan Hoffmann et al., DeepMind, 2022.
 
 [Will We Run Out of Data? Limits of LLM Scaling Based on Human-Generated Data](https://arxiv.org/abs/2211.04325)&mdash;Pablo Villalobos et al., Epoch AI, 2024.
+
+[Scaling Data-Constrained Language Models](https://arxiv.org/abs/2305.16264)&mdash;Niklas Muennighoff et al., 2023.
+
+[AI Models Collapse When Trained on Recursively Generated Data](https://www.nature.com/articles/s41586-024-07566-y)&mdash;Ilia Shumailov et al., *Nature*, 2024.
 
 [Measuring AI Ability to Complete Long Software Tasks](https://arxiv.org/abs/2503.14499)&mdash;METR, 2025.
 
