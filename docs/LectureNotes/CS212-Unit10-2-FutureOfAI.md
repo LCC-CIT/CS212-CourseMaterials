@@ -64,20 +64,44 @@ Ray Kurzweil (born in 1948), a renowned futurist and inventor who joined Google 
      - Neural enhancement through brain-machine interfaces could augment human intelligence, creativity, and emotional capacity.
      - Collaborative human-machine intelligence could tackle problems synergistically.
 
-### AI Industry and Thought Leaders on the Future of AI
+## AI Industry and Thought Leaders on the Future of AI
 
-- **Elon Musk**: CEO of Tesla and SpaceX, and co-founder of Neuralink. In 2026, his AI company, xAI (maker of Grok), merged into SpaceX and is now called SpaceXAI.  
-  Musk is more cautious than Kurzweil, he has expressed concerns about advanced AI and the need for regulations to prevent its misuse. He acknowledges the transformative potential of AI and supports human-AI symbiosis through his Neuralink project.
-- **Nick Bostrom**: Philosopher and former director of the Future of Humanity Institute at Oxford University (closed in 2024).  
-  As author of *Superintelligence: Paths, Dangers, Strategies*, Bostrom examines the risks and opportunities of superintelligent AI, advocating for ethical considerations in its development.
+Not everyone is as optimistic as Kurzweil. Here's how some of the most influential people in AI see its future, grouped from most to least optimistic.
+
+### Optimists: AI Will Make the World Much Better
+
 - **Sam Altman**: CEO of OpenAI.  
-  Altman has discussed the potential of AGI to fundamentally alter society, advocating for collaborative efforts to ensure positive outcomes.
+  Altman has discussed the potential of AGI to fundamentally alter society, advocating for collaborative efforts to ensure positive outcomes. In his 2025 blog post "The Gentle Singularity," he predicts that superintelligence will arrive gradually and bring a world of abundance.
 - **Bill Gates**: Co-founder of Microsoft, philanthropist.  
   Gates is optimistic about the future of AI, particularly in its potential to address global challenges like healthcare, education, and inequality. While acknowledging the possibility of the singularity with its radical benefits, he is more focused on AI’s capacity to enhance human capabilities rather than surpass them.
-- **Max Tegmark**: Physicist and founder of the Future of Life Institute.  
-  Tegmark explores AI futures, including scenarios where advanced AI reshapes human life. He discusses these ideas in his book *Life 3.0*.
 - **Peter Diamandis**: Founder of XPRIZE.
   As co-founder of Singularity University, Diamandis often speaks about the exponential growth of technology leading to transformative changes.
+- **Marc Andreessen**: Venture capitalist and co-creator of Mosaic, one of the first web browsers.  
+  In his 2023 essay "Why AI Will Save the World," he argues that AI will make everything better and that fears about it are overblown. He opposes most AI regulation.
+- **Yann LeCun**: Winner of the 2018 Turing Award, former chief AI scientist at Meta, and founder of the startup AMI Labs.  
+  LeCun says fears that AI will wipe out humanity are nonsense, because we will learn to make AI safe as we build it. He also argues that LLMs will never reach human-level intelligence, and that a different kind of AI, called world models, is needed.
+
+### Mixed: Hopeful, but Worried About the Risks
+
+- **Dario Amodei**: Co-founder and CEO of Anthropic, maker of Claude.  
+  In his 2024 essay "Machines of Loving Grace," Amodei describes how AI could compress decades of progress in medicine and science into a few years. But he also warns about serious risks, and in 2025 he estimated there is a 25% chance that things go "really, really badly."
+- **Demis Hassabis**: Co-founder and CEO of Google DeepMind. He shared the 2024 Nobel Prize in Chemistry for AlphaFold, which predicts the shapes of proteins.  
+  Hassabis believes AI could help cure diseases and solve problems like climate change, but he calls for international cooperation and safety standards before AGI arrives.
+- **Elon Musk**: CEO of Tesla and SpaceX, and co-founder of Neuralink. In 2026, his AI company, xAI (maker of Grok), merged into SpaceX and is now called SpaceXAI.  
+  Musk is more cautious than Kurzweil; he has expressed concerns about advanced AI and the need for regulations to prevent its misuse. He has estimated a 10% to 20% chance that AI goes badly for humanity, while still building AI himself. He acknowledges the transformative potential of AI and supports human-AI symbiosis through his Neuralink project.
+- **Nick Bostrom**: Philosopher and former director of the Future of Humanity Institute at Oxford University (closed in 2024).  
+  As author of *Superintelligence: Paths, Dangers, Strategies* (2014), Bostrom examines the risks and opportunities of superintelligent AI, advocating for ethical considerations in its development. His later book, *Deep Utopia* (2024), looks at what life could be like if AI goes well.
+
+### Pessimists: AI Could Lead to Disaster
+
+- **Geoffrey Hinton**: One of the "godfathers of AI," winner of the 2018 Turing Award and the 2024 Nobel Prize in Physics.  
+  Hinton left Google in 2023 so he could speak freely about the dangers of AI. He has estimated a 10% to 20% chance that AI leads to human extinction within 30 years.
+- **Yoshua Bengio**: Another "godfather of AI" and 2018 Turing Award winner.  
+  Bengio led the *International AI Safety Report* and started LawZero, a nonprofit working on AI that is safe by design.
+- **Max Tegmark**: MIT physicist and founder of the Future of Life Institute.  
+  Tegmark explores AI futures, including scenarios where advanced AI reshapes human life. He discusses these ideas in his book *Life 3.0*. His institute organized open letters calling for a pause on the most powerful AI (2023) and a ban on developing superintelligence until it can be done safely (2025).
+- **Eliezer Yudkowsky**: Co-founder of the Machine Intelligence Research Institute.  
+  Yudkowsky is the most pessimistic of all. His 2025 book with Nate Soares, *If Anyone Builds It, Everyone Dies*, argues that superhuman AI built with today's methods would almost certainly wipe out humanity.
 
 ## Moore's Law
 
