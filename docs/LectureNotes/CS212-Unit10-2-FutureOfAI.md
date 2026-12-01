@@ -14,7 +14,7 @@ author: Brian Bird
 
 [TOC]
 
-### The Singularity
+## The Singularity
 
 Ray Kurzweil (born in 1948), a renowned futurist and inventor who joined Google in 2012 as a director of engineering, has made several predictions about what he calls "The Singularity". Here are some key points:
 
@@ -131,7 +131,7 @@ Estimating the computing power of the human brain in terms of Tera Operations pe
 - NVIDIA’s B200 GPU, widely used in AI data centers today, can perform about 4,500 TOPs (using 8-bit numbers) for specialized tasks like deep learning, but it uses about 1,000 watts of power. An older GPU, the A100 (2020), performs about 600 TOPs using 400 watts. GPUs are still far behind the brain in terms of generality and efficiency.
 - The fastest supercomputers, such as El Capitan, reach more than an exaflop (10<sup>18</sup> operations per second), but they use tens of megawatts of power, compared to the brain's 20 watts.
 
-#### Conclusion
+#### Conclusion: Brain vs. AI Hardware
 
 While the human brain’s estimated computing power is often cited as 1,000–100,000 TOPs, its qualitative capabilities, adaptability, and energy efficiency far surpass those of current artificial systems. These differences highlight the significant challenges in replicating human cognition through AI.
 
