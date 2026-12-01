@@ -16,7 +16,15 @@ author: Brian Bird
 
 ## What Is AGI?
 
-**Artificial general intelligence (AGI)** is AI that can do most of the thinking work that people can do, as well as people can do it. Today's AI is very good at some tasks (writing code, answering questions, playing chess) and surprisingly bad at others. AGI would be good at nearly all of them, including learning new tasks on its own.
+**Artificial general intelligence (AGI)** is AI that can do most of the thinking work that people can do, as well as people can do it. Today's AI is very good at some tasks (writing code, answering questions, playing chess) and surprisingly bad at others. For example, today's AI:
+
+- Can't keep learning from experience the way people do. Once a model is trained, it doesn't remember what it learned from one conversation to the next unless it's given notes to read.
+- Makes things up (hallucinates) and often doesn't know when it's wrong.
+- Struggles with puzzles that are new to it, even ones a child could solve after seeing a couple of examples.
+- Has trouble with long projects that take many steps over days or weeks, without a person checking its work.
+- Can't reliably do most physical tasks in the real world, like cleaning up a messy kitchen or fixing a leaky faucet. AI-powered robots are far behind chatbots.
+
+AGI would be good at nearly all of the tasks people can do, including learning new tasks on its own.
 
 There is no single agreed-on definition. Here are a few that are often cited:
 
@@ -86,7 +94,16 @@ Two other common measures describe how big a model is:
 - **Training compute**: The total number of calculations used to train a model, measured in FLOP (floating-point operations). The largest models are now trained with more than 10<sup>26</sup> FLOP. According to [Epoch AI](https://epoch.ai/trends), the compute used to train the largest models has grown about 4 to 5 times every year since 2010.
 - **Parameters**: The number of weights in the neural network. GPT-2 (2019) had 1.5 billion parameters. Today's largest models are estimated to have trillions.
 
-Researchers discovered **scaling laws** ([Kaplan et al., 2020](https://arxiv.org/abs/2001.08361)): when you train a bigger model on more data with more compute, its performance gets better in a predictable way. This is a big reason why AI companies are building such huge data centers, and why many people expect AI to keep improving. But bigger isn't the same as smarter, so we also need to measure what a model can actually do.
+Researchers discovered **scaling laws** ([Kaplan et al., 2020](https://arxiv.org/abs/2001.08361)): when you train a bigger model on more data with more compute, its performance gets better in a predictable way. This is a big reason why AI companies are building such huge data centers, and why many people expect AI to keep improving.
+
+But scaling has **diminishing returns**. Each time you multiply the training compute by 10, the model improves by about the same *amount*, so every step forward costs about 10 times as much as the last one. There are other limits too:
+
+- **Data**: Bigger models need more training data. Researchers found that many early LLMs were too big for the amount of data they were trained on, and that a smaller model trained on more data can do better for the same cost ([Hoffmann et al., 2022](https://arxiv.org/abs/2203.15556)). But AI companies have already used most of the high-quality text on the internet, and [Epoch AI estimates](https://arxiv.org/abs/2211.04325) that the supply of public human-written text will be used up sometime between 2026 and 2032.
+- **Cost and power**: Training the largest models costs billions of dollars and needs as much electricity as a small city.
+
+Because of these limits, AI companies have turned to other ways to make models smarter, not just bigger. For example, *reasoning models* (starting with OpenAI's o1 in 2024) spend more computing time "thinking" through a problem step by step before they answer, and they are trained with reinforcement learning to solve problems that have clear right answers, like math and coding problems.
+
+Bigger isn't the same as smarter, so we also need to measure what a model can actually do.
 
 ### Perplexity
 
@@ -194,53 +211,12 @@ If a measure of AI capability, like METR's time horizon, keeps doubling every fe
 
 ### Ray Kurzweil's Prediction: The Singularity
 
-Ray Kurzweil (born in 1948), a renowned futurist and inventor who joined Google in 2012 as a director of engineering, has made several predictions about what he calls "The Singularity". His predictions about when computers would reach human-level intelligence are some of the best known. Here are some key points:
+Ray Kurzweil (born in 1948), a futurist and inventor who joined Google in 2012, made some of the best-known predictions about when AI would reach human level. In *The Singularity Is Near* (2005), and again in *The Singularity Is Nearer* (2024), he predicted that:
 
-- **Law of Accelerating Returns**: Kurzweil describes his law of accelerating returns which predicts an exponential increase in technologies like computers, genetics, nanotechnology, robotics, and artificial intelligence.
+- **By 2029**, a computer will pass the Turing test and reach human-level intelligence.
+- **By 2045**, the **Singularity** will arrive: machine intelligence will be vastly more powerful than all human intelligence combined, and humans will merge with machines.
 
-- **Timeline**
-
-  Based on *The Singularity Is Near* (2005) by Kurzweil. In his 2024 sequel, *The Singularity Is Nearer*, he kept the same dates.
-
-  - **Computers Surpass Humans**: By 2029, a computer will pass the Turing test.  
-    In 2025, researchers at UC San Diego found that people chatting with GPT-4.5 judged it to be human 73% of the time, more often than they picked the real human.
-  - **Humans Become Machines**: By the early 2030s, technology will be able to copy human brains and put them onto electronic mechanisms.
-  - **The Singularity**: Kurzweil predicts that the Singularity — the moment when technology becomes smarter than humans — will happen by 2045.  
-    Machine intelligence will be vastly more powerful than all human intelligence combined. Machines' intelligence and humans will merge.
-
-- **Benefits of the Singularity**
-
-  Kurzweil claims the Singularity will bring these benefits:
-
-  1. **Accelerated Innovation**
-     Innovations like curing diseases, extending human lifespans, or developing sustainable energy solutions could happen faster and more effectively.
-
-  2. **Economic Productivity**
-     - Automation of nearly all jobs could lead to unprecedented economic growth and efficiency.
-     - Labor-intensive and dangerous tasks could be handled exclusively by machines, reducing risk and increasing productivity.
-
-  3. **Improved Decision-Making**
-     Global issues like climate change, economic instability, and geopolitical conflicts might be addressed more effectively.
-
-  4. **Personalized Education and Healthcare**
-     - AI could provide highly personalized learning experiences tailored to individual needs and abilities.
-     - In healthcare, diagnosis, treatment, and even disease prevention could be revolutionized through precise and individualized care.
-
-  5. **Enhanced Quality of Life**
-     - Machines could take over mundane, repetitive tasks, allowing humans more time to pursue creativity, leisure, and personal fulfillment.
-     - Universal basic income or similar economic systems might emerge to distribute wealth generated by superintelligent automation.
-
-  6. **Scientific Discovery**
-     - Superintelligent machines could help uncover fundamental truths about the universe, such as understanding consciousness, exploring deep space, or unraveling quantum mysteries.
-     - Simulations and predictions of complex systems could become far more accurate, aiding fields like astrophysics and molecular biology.
-
-  7. **Potential for a Post-Scarcity Society**
-     - Automation could make essential goods and services abundant and affordable, reducing or eliminating poverty and inequality.
-     - Renewable energy and resource optimization could address global scarcity.
-
-  8. **Interfacing with Human Cognition**
-     - Neural enhancement through brain-machine interfaces could augment human intelligence, creativity, and emotional capacity.
-     - Collaborative human-machine intelligence could tackle problems synergistically.
+Kurzweil bases this on his *law of accelerating returns*: technology improves exponentially, so progress keeps getting faster. He is an optimist who expects the Singularity to cure diseases, extend human lifespans, end poverty, and greatly expand human intelligence through brain-computer interfaces.
 
 ### Other Predictions
 
@@ -252,6 +228,18 @@ Many people now expect AGI much sooner than they did just a few years ago:
 - **Skeptics**: Yann LeCun and others argue that today's LLMs are missing key abilities, like understanding the physical world, remembering, and planning, and that reaching AGI will take new breakthroughs, not just bigger models.
 
 Keep in mind that AI company leaders have a financial interest in convincing investors that AGI is close, and that each of these predictions uses a different definition of AGI.
+
+### A Warning: Superintelligence Could Lead to Human Extinction
+
+Most predictions are about *when* AGI will arrive. Eliezer Yudkowsky and Nate Soares, of the Machine Intelligence Research Institute, focus on what happens next. In their 2025 book, *If Anyone Builds It, Everyone Dies: Why Superhuman AI Would Kill Us All*, they warn about **superintelligence**, AI that is far smarter than humans. They expect it could follow soon after AGI, once AI can help build better AI. Their main arguments are:
+
+- **AI is grown, not crafted.** Nobody writes the billions of numbers inside a neural network; they come from training. So nobody can look inside a model and understand or fix its goals.
+- **You don't get what you train for.** Training rewards good answers, but the AI may end up wanting things that only loosely match what its trainers intended.
+- **Humans would be in the way.** A superintelligent AI wouldn't need to hate us. If it doesn't care about us, we would be competitors for resources, a threat that might shut it down, or just raw material.
+- **We would lose, and we only get one try.** Just as people can't beat the best chess programs, humanity couldn't outsmart a superintelligent AI. And if it has the wrong goals, there's no chance to learn from the mistake.
+
+The authors call for an international treaty to stop the development of more powerful AI, enforced by monitoring the powerful computer chips used to train it. Many AI researchers think their conclusion is too extreme, but some leading researchers share their concern. Geoffrey Hinton, for example, has estimated a 10% to 20% chance that AI leads to human extinction within 30 years.
+
 
 ## AI Industry and Thought Leaders on the Future of AI
 
@@ -312,6 +300,10 @@ Not everyone is as optimistic as Kurzweil. Here's how some of the most influenti
 
 [Machine Learning Trends](https://epoch.ai/trends)&mdash;Epoch AI.
 
+[Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556)&mdash;Jordan Hoffmann et al., DeepMind, 2022.
+
+[Will We Run Out of Data? Limits of LLM Scaling Based on Human-Generated Data](https://arxiv.org/abs/2211.04325)&mdash;Pablo Villalobos et al., Epoch AI, 2024.
+
 [Measuring AI Ability to Complete Long Software Tasks](https://arxiv.org/abs/2503.14499)&mdash;METR, 2025.
 
 [GDPval](https://openai.com/index/gdpval/)&mdash;OpenAI, 2025.
@@ -323,6 +315,8 @@ Not everyone is as optimistic as Kurzweil. Here's how some of the most influenti
 [Machines of Loving Grace](https://www.darioamodei.com/essay/machines-of-loving-grace)&mdash;Dario Amodei, 2024.
 
 [The Gentle Singularity](https://blog.samaltman.com/the-gentle-singularity)&mdash;Sam Altman, 2025.
+
+[If Anyone Builds It, Everyone Dies](https://ifanyonebuildsit.com/)&mdash;Eliezer Yudkowsky and Nate Soares, 2025. The book's website.
 
 ### From the Earlier Version of These Notes
 
