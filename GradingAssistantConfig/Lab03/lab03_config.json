@@ -5,6 +5,9 @@
     "groupCell": "B26"
   },
   "runtimeCheck": "run_check",
+  "execution": {
+    "packages": ["scikit-learn"]
+  },
   "mappings": [
     {
       "label": "Code review with \"Prod\" column completed",
