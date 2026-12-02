@@ -8,6 +8,7 @@
   "execution": {
     "packages": ["scikit-learn"]
   },
+  "supportFilesHelp": "GRADER_DATA.md",
   "mappings": [
     {
       "label": "Code review with \"Prod\" column completed",
