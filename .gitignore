@@ -213,4 +213,4 @@ __marimo__/
 .lycheecache
 
 # Datasets downloaded for grading (GradingAssistant runCheck supportFiles)
-GradingAssistant/*/grader_data/
+GradingAssistantConfig/*/grader_data/
