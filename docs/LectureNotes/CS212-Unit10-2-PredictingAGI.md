@@ -59,7 +59,8 @@ There is no single agreed-on definition. Here are a few that are often cited:
 
 #### Related Terms
 
-- **Artificial superintelligence (ASI)**, or just **superintelligence**: AI that is far smarter than the best humans in nearly every area. This is the term AI companies are using more and more as their long-term goal. For example, Meta named its AI research group Meta Superintelligence Labs in 2025.
+- **Artificial superintelligence (ASI)**, or just **superintelligence**: AI that is <u>far smarter than the best humans in nearly every area</u>. A stage of AI development that comes after AGI. This is the term AI companies are using more and more as their long-term goal. For example, Meta named its AI research group Meta Superintelligence Labs in 2025.
+- **Recursive self-improvement (RSI)**: AI that can design better AI on its own (autonomously) so that each new version designs a better one. This could lead to an "intelligence explosion," a term coined by the mathematician I. J. Good in 1965. Today, AI already *helps* researchers build new AI models, but people still direct the work. RSI is one possible way to get from AGI to superintelligence, but it isn't part of the definition of either one.
 - **The Singularity**: Ray Kurzweil's term for the point when AI becomes smarter than humans and technology starts to advance so fast that we can't predict what comes after.
 - **Powerful AI** and **transformative AI**: Terms some researchers use instead of AGI, because they describe what AI can *do* (for example, compress decades of scientific progress into a few years) rather than how "intelligent" it is.
 
@@ -225,7 +226,7 @@ This table compares estimates for the human brain with the most capable AI model
 | Computing power (TOPs) | About 1,000 TOPs (best guess), possibly up to 100,000 TOPs, using about 20 watts | Not disclosed. Estimate: training uses 100,000 or more GPUs, roughly 500 million TOPs in total. Running one copy of a model takes a server of about 8 GPUs, roughly 36,000 TOPs (a single B200 GPU does about 4,500 TOPs using about 1,000 watts). |
 | Training compute | About 10<sup>24</sup> operations (possibly up to 10<sup>26</sup>) to "train" a brain over the first 20 years of life[^brain-train] | Not disclosed. Estimate: about 10<sup>27</sup> FLOP. Epoch AI estimates that OpenAI's GPT-6 Astra (2026) used about 9 x 10<sup>26</sup> FLOP, the largest known training run. |
 | Parameters | About 100 trillion to 860 trillion synapses (connections between neurons) | Not disclosed. Estimate: roughly 1 trillion to 5 trillion parameters, though outside estimates vary widely. The largest open-weight models, whose sizes are published, have more than 1 trillion. |
-| Perplexity | People are worse at predicting the next word than even small LLMs. When guessing the next token, people were right 29% of the time, compared to 56% for GPT-3 ([Shlegeris et al., 2022](https://arxiv.org/abs/2212.11281)). | Not published by AI companies. Estimate: in the single digits on typical web text. For comparison, a 6-billion-parameter model from 2021 (GPT-J) had a perplexity of about 12.5 on a large collection of web and book text (the Pile). |
+| Perplexity | People are worse at predicting the next word than even small LLMs. When guessing the next token, people were right 29% of the time, compared to 56% for GPT-3 ([Shlegeris et al., 2022](https://arxiv.org/abs/2212.11281)). | Not published by AI companies. Estimate: in the single digits on typical web text. For comparison, a 6-billion-parameter model from 2021 (GPT-J) had a perplexity of about 5 on a large collection of web and book text (the Pile). |
 | Benchmarks | GPQA Diamond: PhD experts score about 65% in their own field. ARC-AGI-2: every puzzle was solved by at least two people in two tries or less. | Humanity's Last Exam (with tools): 74.2% (Fable 5.2). ARC-AGI-2: 93.8% (Fable 5.2) and 95.8% (GPT-6.2 Astra). ARC-AGI-3: 81.2% (Fable 5.2). |
 | Human preference | Not applicable | Elo rating of about 1,530 (Google's Gemini 4 Carbon led LMArena in November 2026). The leader changes every few weeks. |
 | Real-world tasks (METR time horizon) | Human experts are the yardstick. METR has skilled professionals do each task and records how long it takes them, from seconds to days. People can also complete projects that take weeks or months. | About 27 hours (late 2026): the best models succeed about half the time on programming tasks that take a skilled human expert about 27 hours to do.[^time-horizon] This doubles about every 3.6 months. |
@@ -348,7 +349,11 @@ Not everyone is as optimistic as Kurzweil. Here's how some of the most influenti
 
 [Superintelligence](https://en.wikipedia.org/wiki/Superintelligence)&mdash;Wikipedia.
 
+[Technological singularity](https://en.wikipedia.org/wiki/Technological_singularity)&mdash;Wikipedia. Covers I. J. Good's "intelligence explosion" and Kurzweil's Singularity.
+
 [OpenAI Charter](https://openai.com/charter/)&mdash;OpenAI.
+
+[Mark Zuckerberg Announces Creation of Meta Superintelligence Labs. Read the Memo](https://www.nbcnewyork.com/news/business/money-report/mark-zuckerberg-announces-creation-of-meta-superintelligence-labs-read-the-memo/6320911/)&mdash;CNBC, 2025.
 
 [Levels of AGI for Operationalizing Progress on the Path to AGI](https://arxiv.org/abs/2311.02462)&mdash;Meredith Ringel Morris et al., Google DeepMind, 2023.
 
@@ -358,19 +363,15 @@ Not everyone is as optimistic as Kurzweil. Here's how some of the most influenti
 
 [The Cost of Cortical Computation](https://doi.org/10.1016/S0960-9822%2803%2900135-0)&mdash;Peter Lennie, *Current Biology*, 2003.
 
-[Perplexity](https://en.wikipedia.org/wiki/Perplexity)&mdash;Wikipedia.
+[Nvidia's next-gen AI GPU revealed: Blackwell B200 GPU delivers up to 20 petaflops of compute](https://www.tomshardware.com/pc-components/gpus/nvidias-next-gen-ai-gpu-revealed-blackwell-b200-gpu-delivers-up-to-20-petaflops-of-compute-and-massive-improvements-over-hopper-h100)&mdash;Tom's Hardware, 2024.
 
-[Language Models Are Better Than Humans at Next-Token Prediction](https://arxiv.org/abs/2212.11281)&mdash;Buck Shlegeris et al., 2022.
-
-[ARC Prize Leaderboard](https://arcprize.org/leaderboard)&mdash;ARC Prize Foundation.
-
-[Claude Fable 5.2](https://www.anthropic.com/claude/fable)&mdash;Anthropic, 2026. Benchmark results for the top model in the summary table.
-
-[Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361)&mdash;Jared Kaplan et al., OpenAI, 2020.
+[El Capitan (supercomputer)](https://en.wikipedia.org/wiki/El_Capitan_%28supercomputer%29)&mdash;Wikipedia.
 
 [Machine Learning Trends](https://epoch.ai/trends)&mdash;Epoch AI.
 
 [Data on AI Models](https://epoch.ai/data/ai-models)&mdash;Epoch AI. Training compute estimates for notable models.
+
+[Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361)&mdash;Jared Kaplan et al., OpenAI, 2020.
 
 [Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556)&mdash;Jordan Hoffmann et al., DeepMind, 2022.
 
@@ -380,41 +381,87 @@ Not everyone is as optimistic as Kurzweil. Here's how some of the most influenti
 
 [AI Models Collapse When Trained on Recursively Generated Data](https://www.nature.com/articles/s41586-024-07566-y)&mdash;Ilia Shumailov et al., *Nature*, 2024.
 
+[Learning to Reason with LLMs](https://openai.com/index/learning-to-reason-with-llms/)&mdash;OpenAI, 2024. Introduces o1, the first reasoning model.
+
+[Perplexity](https://en.wikipedia.org/wiki/Perplexity)&mdash;Wikipedia.
+
+[Language Models Are Better Than Humans at Next-Token Prediction](https://arxiv.org/abs/2212.11281)&mdash;Buck Shlegeris et al., 2022.
+
+[Cerebras-GPT: Open Compute-Optimal Language Models Trained on the Cerebras Wafer-Scale Cluster](https://arxiv.org/abs/2304.03208)&mdash;Nolan Dey et al., Cerebras, 2023. Table 2 gives GPT-J's loss on the Pile test set (1.613), which is a perplexity of about 5.
+
+[Measuring Massive Multitask Language Understanding](https://arxiv.org/abs/2009.03300)&mdash;Dan Hendrycks et al., 2020. The MMLU benchmark.
+
+[GPQA: A Graduate-Level Google-Proof Q&A Benchmark](https://arxiv.org/abs/2311.12022)&mdash;David Rein et al., 2023.
+
+[Humanity's Last Exam](https://arxiv.org/abs/2501.14249)&mdash;Long Phan et al., Center for AI Safety and Scale AI, 2025.
+
+[FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning in AI](https://arxiv.org/abs/2411.04872)&mdash;Elliot Glazer et al., Epoch AI, 2024.
+
+[SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)&mdash;Carlos E. Jimenez et al., 2023.
+
+[ARC Prize Leaderboard](https://arcprize.org/leaderboard)&mdash;ARC Prize Foundation.
+
+[Introducing Claude Fable 5.2 and Claude Mythos 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)&mdash;Anthropic, 2026. Benchmark results for the top model in the summary table.
+
 [Measuring AI Ability to Complete Long Software Tasks](https://arxiv.org/abs/2503.14499)&mdash;METR, 2025.
 
 [GDPval](https://openai.com/index/gdpval/)&mdash;OpenAI, 2025.
 
+[Large Language Models Pass the Turing Test](https://arxiv.org/abs/2503.23674)&mdash;Cameron Jones and Benjamin Bergen, UC San Diego, 2025.
+
+### Exponential Growth
+
+[Wheat and chessboard problem](https://en.wikipedia.org/wiki/Wheat_and_chessboard_problem)&mdash;Wikipedia.
+
+[Moore's law](https://en.wikipedia.org/wiki/Moore's_law)&mdash;Wikipedia.
+
+[What is Moore's Law?](https://ourworldindata.org/moores-law)&mdash;Our World in Data.
+
+[The Death of Moore's Law: What it means and what might fill the gap](https://cap.csail.mit.edu/death-moores-law-what-it-means-and-what-might-fill-gap-going-forward)&mdash;MIT CSAIL. Charles Leiserson on the end of Moore's Law.
+
+[AMD's Zen 5 chips pack in 8.315 billion transistors per compute die, a 28% increase in density](https://www.tomshardware.com/pc-components/cpus/amds-zen-5-chips-pack-in-8315-billion-transistors-per-compute-die-a-28-increase-in-density)&mdash;Tom's Hardware, 2024.
+
 ### Predicting AGI
 
-[Thousands of AI Authors on the Future of AI](https://arxiv.org/abs/2401.02843)&mdash;Katja Grace et al., 2024.
-
-[Machines of Loving Grace](https://www.darioamodei.com/essay/machines-of-loving-grace)&mdash;Dario Amodei, 2024.
-
-[The Gentle Singularity](https://blog.samaltman.com/the-gentle-singularity)&mdash;Sam Altman, 2025.
-
-[If Anyone Builds It, Everyone Dies](https://ifanyonebuildsit.com/)&mdash;Eliezer Yudkowsky and Nate Soares, 2025. The book's website.
-
-### From the Earlier Version of These Notes
-
-[Ray Kurzweil's Most Exciting Predictions About the Future of Humanity](https://futurism.com/ray-kurzweils-most-exciting-predictions-about-the-future-of-humanity)&mdash;Futurism.
 [The Singularity Is Near](https://en.wikipedia.org/wiki/The_Singularity_Is_Near)&mdash;Wikipedia.
 
 [The Singularity Is Nearer](https://en.wikipedia.org/wiki/The_Singularity_Is_Nearer)&mdash;Wikipedia.
 
-[Large Language Models Pass the Turing Test](https://arxiv.org/abs/2503.23674)&mdash;Cameron Jones and Benjamin Bergen, UC San Diego, 2025.
+[Reflections](https://blog.samaltman.com/reflections)&mdash;Sam Altman, 2025. "We are now confident we know how to build AGI."
 
-[Transhumanist author predicts artificial super-intelligence](https://www.techspot.com/news/103740-transhumanist-author-predicts-artificial-super-intelligence-immortality-singularity.html)&mdash;Techspot.
+[Machines of Loving Grace](https://www.darioamodei.com/essay/machines-of-loving-grace)&mdash;Dario Amodei, 2024.
 
-[Wheat and chessboard problem](https://en.wikipedia.org/wiki/Wheat_and_chessboard_problem)&mdash;Wikipedia.
+[AI That Can Match Humans at Any Task Will Be Here in Five to 10 Years, Google DeepMind CEO Says](https://www.nbcnews.com/business/business-news/ai-can-match-humans-task-will-five-10-years-google-deepmind-ceo-says-rcna196771)&mdash;NBC News, 2025.
 
-[What is Moore's Law? - Our World in Data](https://ourworldindata.org/moores-law).
+[Thousands of AI Authors on the Future of AI](https://arxiv.org/abs/2401.02843)&mdash;Katja Grace et al., 2024.
 
-[The Death of Moore’s Law: What it means and what might fill the gap](https://cap.csail.mit.edu/death-moores-law-what-it-means-and-what-might-fill-gap-going-forward).
-[Moore's law](https://en.wikipedia.org/wiki/Moore's_law)&mdash;Wikipedia, 2024.
+[If Anyone Builds It, Everyone Dies](https://ifanyonebuildsit.com/)&mdash;Eliezer Yudkowsky and Nate Soares, 2025. The book's website.
 
-[Nvidia's next-gen AI GPU revealed: Blackwell B200 GPU delivers up to 20 petaflops of compute](https://www.tomshardware.com/pc-components/gpus/nvidias-next-gen-ai-gpu-revealed-blackwell-b200-gpu-delivers-up-to-20-petaflops-of-compute-and-massive-improvements-over-hopper-h100)&mdash;Tom's Hardware, 2024.
+### Thought Leaders on the Future of AI
 
-[AMD's Zen 5 chips pack in 8.315 billion transistors per compute die, a 28% increase in density](https://www.tomshardware.com/pc-components/cpus/amds-zen-5-chips-pack-in-8315-billion-transistors-per-compute-die-a-28-increase-in-density)&mdash;Tom's Hardware, 2024.
+[The Gentle Singularity](https://blog.samaltman.com/the-gentle-singularity)&mdash;Sam Altman, 2025.
+
+[Why AI Will Save the World](https://a16z.com/ai-will-save-the-world/)&mdash;Marc Andreessen, 2023.
+
+[Yann LeCun's AMI Labs Raises $1.03 Billion to Build World Models](https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/)&mdash;TechCrunch, 2026.
+
+[Amodei on AI: "There's a 25% Chance That Things Go Really, Really Badly"](https://www.axios.com/2025/09/17/anthropic-dario-amodei-p-doom-25-percent)&mdash;Axios, 2025.
+
+[Elon Musk Says There's a 10% to 20% Chance That AI 'Goes Bad'](https://fortune.com/2024/10/30/elon-musk-ai-could-go-bad-existential-threat-xai-fundraising/)&mdash;Fortune, 2024.
+
+[SpaceXAI](https://en.wikipedia.org/wiki/SpaceXAI)&mdash;Wikipedia. How xAI merged into SpaceX in 2026.
+
+[Superintelligence: Paths, Dangers, Strategies](https://en.wikipedia.org/wiki/Superintelligence:_Paths,_Dangers,_Strategies)&mdash;Wikipedia. Nick Bostrom's 2014 book.
+
+[Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton)&mdash;Wikipedia. Includes his estimate of a 10% to 20% chance of human extinction.
+
+[International AI Safety Report](https://internationalaisafetyreport.org/)&mdash;Chaired by Yoshua Bengio, 2025.
+
+[Life 3.0](https://en.wikipedia.org/wiki/Life_3.0)&mdash;Wikipedia. Max Tegmark's 2017 book.
+
+[Pause Giant AI Experiments: An Open Letter](https://futureoflife.org/open-letter/pause-giant-ai-experiments/)&mdash;Future of Life Institute, 2023.
+
+[Statement on Superintelligence](https://superintelligence-statement.org/)&mdash;Future of Life Institute, 2025.
 
 
 
