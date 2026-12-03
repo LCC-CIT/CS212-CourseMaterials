@@ -157,6 +157,34 @@ Establish policies so that employees have guidance on safe and beneficial use of
   - The U.S. has no comprehensive federal AI law. Some states, like California and Colorado, have passed their own AI laws.
 - Use AI in responsible ways. Limit its use by the military and police
 
+### Mitigation Case Studies
+
+These are real examples of governments, companies and individuals taking action to reduce the harms of AI.
+
+#### Government: Italy temporarily bans ChatGPT (privacy)
+
+In March 2023, Italy's data protection authority ordered OpenAI to stop offering ChatGPT in Italy. It said OpenAI had no legal basis for collecting the personal data used to train ChatGPT and didn't keep children from seeing inappropriate content. ChatGPT came back about a month later, after OpenAI added an age check and a way for users to opt out of having their conversations used for training.
+
+#### Government: The TAKE IT DOWN Act (deep fakes)
+
+In May 2025, the U.S. Congress passed the TAKE IT DOWN Act. It makes it a federal crime to publish sexual images of a real person without their consent, including AI-generated deep fakes. Web sites and apps have to remove these images within 48 hours after a victim asks them to.
+
+#### Government: California's frontier AI transparency law (losing control)
+
+In September 2025, California passed the Transparency in Frontier Artificial Intelligence Act (SB 53). Companies that build the largest AI models have to publish how they test for and manage catastrophic risks, report serious safety incidents to the state, and must not punish employees who report safety concerns.
+
+#### Individual: Joy Buolamwini and the Gender Shades study (bias)
+
+As a graduate student at the MIT Media Lab, Joy Buolamwini found that face recognition software couldn't detect her dark-skinned face unless she wore a white mask. Her 2018 Gender Shades study showed that commercial face analysis systems from IBM, Microsoft and others made far more errors on darker-skinned women than on lighter-skinned men. After her research and the 2020 protests over policing, IBM left the face recognition business, and Amazon and Microsoft stopped selling face recognition to police.
+
+#### Individuals: Glaze and Nightshade (copyright)
+
+Researchers at the University of Chicago created two free tools to help artists protect their work. Glaze (2023) makes tiny changes to an image that people can't see but that keep AI models from copying the artist's style. Nightshade (2024) goes further: it "poisons" images so that models trained on them without permission learn the wrong things.
+
+#### Companies: Content Credentials (false information)
+
+Adobe, Microsoft, Google, OpenAI and other companies formed the Coalition for Content Provenance and Authenticity (C2PA) to create Content Credentials. These are tamper-evident labels attached to an image, video or audio file that record who made it and whether AI was used. Adobe also trained its Firefly image generator only on images it had a license to use, and adds Content Credentials to the images Firefly creates.
+
 
 
 ## Reference
@@ -200,6 +228,22 @@ Establish policies so that employees have guidance on safe and beneficial use of
 [AI-powered coding tool wiped out a software company's database in 'catastrophic failure'](https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/)&mdash;Fortune, 2025.
 
 [Agentic misalignment: LLMs as insider threats](https://www.anthropic.com/research/agentic-misalignment)&mdash;Anthropic, 2025.
+
+### Mitigation Case Study Sources
+
+[ChatGPT](https://en.wikipedia.org/wiki/ChatGPT)&mdash;Wikipedia (see the section on the ban in Italy)
+
+[TAKE IT DOWN Act](https://en.wikipedia.org/wiki/TAKE_IT_DOWN_Act)&mdash;Wikipedia
+
+[Transparency in Frontier Artificial Intelligence Act](https://en.wikipedia.org/wiki/Transparency_in_Frontier_Artificial_Intelligence_Act)&mdash;Wikipedia
+
+[Joy Buolamwini](https://en.wikipedia.org/wiki/Joy_Buolamwini)&mdash;Wikipedia
+
+[IBM Policy: CEO letter to Congress on facial recognition](https://www.ibm.com/policy/facial-recognition-sunset-racial-justice-reforms/)&mdash;Arvind Krishna, IBM, 2020.
+
+[Glaze: Protecting Artists from Generative AI](https://glaze.cs.uchicago.edu/)&mdash;University of Chicago (Nightshade is from the same team)
+
+[Content Credentials](https://en.wikipedia.org/wiki/Content_Credentials)&mdash;Wikipedia
 
 ### Web Sites
 
