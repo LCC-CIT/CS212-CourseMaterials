@@ -35,6 +35,9 @@
       "ignoreCommentsBy": [
         "Brian Bird",
         "Olivier Grisel"
+      ],
+      "ignoreFiles": [
+        "fetch_*.py"
       ]
     },
     {
@@ -106,6 +109,9 @@
       "ignoreCommentsBy": [
         "Brian Bird",
         "Olivier Grisel"
+      ],
+      "ignoreFiles": [
+        "fetch_*.py"
       ]
     },
     {
