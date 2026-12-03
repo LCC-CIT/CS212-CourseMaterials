@@ -266,7 +266,7 @@ Moore's Law has been used in the semiconductor industry to guide long-term plann
 
 ### What Happens When Growth Keeps Doubling?
 
-If a measure of AI capability, like METR's time horizon, keeps doubling every few months, it doesn't take many doublings to go from tasks that take a few minutes to tasks that take weeks. That's why some forecasters expect AGI soon. Others point out that exponential trends can't continue forever: they eventually run into limits, like the cost of building data centers, the supply of electricity and computer chips, and the amount of high-quality training data.
+If a measure of AI capability, like METR's time horizon, keeps doubling every few months, it doesn't take many doublings to go from tasks that take a few minutes to tasks that take weeks. That's why some forecasters <u>expect AGI soon</u>. Others point out that <u>exponential trends can't continue forever</u>: they eventually run into limits, like the cost of building data centers, the supply of electricity and computer chips, and the amount of high-quality training data.
 
 ## When Will AGI Arrive?
 
@@ -275,27 +275,30 @@ If a measure of AI capability, like METR's time horizon, keeps doubling every fe
 Ray Kurzweil (born in 1948), a futurist and inventor who joined Google in 2012, made some of the best-known predictions about when AI would reach human level. In *The Singularity Is Near* (2005), and again in *The Singularity Is Nearer* (2024), he predicted that:
 
 - **By 2029**, a computer will pass the Turing test and reach human-level intelligence.
-- **By 2045**, the **Singularity** will arrive: machine intelligence will be vastly more powerful than all human intelligence combined, and humans will merge with machines.
+- **By 2045**, the **Singularity** will arrive: <u>machine intelligence will be vastly more powerful than all human intelligence combined</u>, and humans will merge with machines.
 
-Kurzweil bases this on his *law of accelerating returns*: technology improves exponentially, so progress keeps getting faster. He is an optimist who expects the Singularity to cure diseases, extend human lifespans, end poverty, and greatly expand human intelligence through brain-computer interfaces.
+Kurzweil bases this on his <u>*law of accelerating returns*</u>: technology improves exponentially, so progress keeps getting faster. He is an optimist who expects the Singularity to cure diseases, extend human lifespans, end poverty, and greatly expand human intelligence through brain-computer interfaces.
 
 ### Other Predictions
 
 Many people now expect AGI much sooner than they did just a few years ago:
 
-- **AI company leaders**: In early 2025, Sam Altman wrote that OpenAI was confident it knew how to build AGI. Dario Amodei has said that "powerful AI" could arrive as early as 2026 or 2027. Demis Hassabis has estimated that AGI is 5 to 10 years away.
+- **AI company leaders**: In early 2025, Sam Altman wrote that OpenAI was confident it knew how to build AGI. Dario Amodei has said that "powerful AI" could arrive as early as 2026 or 2027. In March 2025, Demis Hassabis estimated that AGI is 5 to 10 years away (2030 to 2035).
 - **Surveys of AI researchers**: In a [2023 survey of 2,778 AI researchers](https://arxiv.org/abs/2401.02843), the average estimate was a 50% chance that AI could do every task better and more cheaply than humans by 2047. That was 13 years earlier than the same survey found just one year before.
 - **Forecasting websites**: On [Metaculus](https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/), where people compete to make accurate predictions, the average forecast for the first general AI system was around 2030 as of late 2026, decades sooner than forecasters expected in 2020.
 - **Skeptics**: Yann LeCun and others argue that today's LLMs are missing key abilities, like understanding the physical world, remembering, and planning, and that reaching AGI will take new breakthroughs, not just bigger models.
 
-Keep in mind that AI company leaders have a financial interest in convincing investors that AGI is close, and that each of these predictions uses a different definition of AGI.
+Caveat: AI company leaders have a financial interest in convincing investors that AGI is close, and that each of these predictions uses a different definition of AGI.
 
 ### A Warning: Superintelligence Could Lead to Human Extinction
 
-Most predictions are about *when* AGI will arrive. Eliezer Yudkowsky and Nate Soares, of the Machine Intelligence Research Institute, focus on what happens next. In their 2025 book, *If Anyone Builds It, Everyone Dies: Why Superhuman AI Would Kill Us All*, they warn about **superintelligence**, AI that is far smarter than humans. They expect it could follow soon after AGI, once AI can help build better AI. Their main arguments are:
+Most predictions are about *when* AGI will arrive. Eliezer Yudkowsky and Nate Soares, of the Machine Intelligence Research Institute, focus on what happens next. In their 2025 book, *If Anyone Builds It, Everyone Dies: Why Superhuman AI Would Kill Us All*, they warn about **superintelligence**, AI that is far smarter than humans. They expect it could follow soon after AGI, once AI can help build better AI (possibly through recursive self-improvement (RSI), though their argument applies to superintelligence however it is built).
 
-- **AI is grown, not crafted.** Nobody writes the billions of numbers inside a neural network; they come from training. So nobody can look inside a model and understand or fix its goals.
+Their main arguments are:
+
+- **AI is grown, not crafted.** Nobody writes the billions of numbers inside a neural network; they come <u>from training</u>. So nobody can look inside a model and understand or fix its goals.
 - **You don't get what you train for.** Training rewards good answers, but the AI may end up wanting things that only loosely match what its trainers intended.
+  - **The evolution analogy:**  Evolution "trained" humans only on whether they survived and reproduced, but we ended up wanting things that loosely track that goal, like the taste of sugar. Now we like to eat sweets, which can defeat the original purpose. 
 - **Humans would be in the way.** A superintelligent AI wouldn't need to hate us. If it doesn't care about us, we would be competitors for resources, a threat that might shut it down, or just raw material.
 - **We would lose, and we only get one try.** Just as people can't beat the best chess programs, humanity couldn't outsmart a superintelligent AI. And if it has the wrong goals, there's no chance to learn from the mistake.
 
