@@ -41,6 +41,54 @@ author: Brian Bird
 - Military and police abuse
 - Humans losing control of AI
 
+### Case Studies
+
+Each of these real events illustrates one of the dangers listed above.
+
+#### Lost jobs: The 2023 Hollywood writers' strike
+
+In 2023, the Writers Guild of America went on strike for 148 days. One of their main concerns was that studios would use AI to write scripts and cut writers out. The contract that ended the strike says AI can't be credited as a writer, and studios can't make writers use AI.
+
+#### Invasion of privacy: Clearview AI
+
+Clearview AI built a face recognition database by scraping billions of photos from social media and other web sites without anyone's permission. It sold searches of this database to police departments and other customers. Regulators in several European countries, including Italy, France, Greece and the Netherlands, fined the company millions of euros for breaking privacy laws.
+
+#### Copyright: The New York Times v. Microsoft and OpenAI
+
+In December 2023, The New York Times sued OpenAI and Microsoft, claiming that millions of its articles were used to train GPT models without permission or payment. The Times showed examples where ChatGPT reproduced its articles almost word for word. (See also the Anthropic settlement described below under [Organizations that create AI](#organizations-that-create-ai).)
+
+#### Hindering education: "Your Brain on ChatGPT"
+
+In a 2025 study at the MIT Media Lab, researchers measured the brain activity of students while they wrote essays. Students who used ChatGPT showed less brain engagement than students who wrote on their own, and most of them could not accurately quote from the essays they had just "written."
+
+#### Diminished sense of what it means to be human: Character.AI and LaMDA
+
+In 2022, Google engineer Blake Lemoine claimed that Google's LaMDA chatbot was sentient and deserved rights. Google disagreed and fired him. In 2024, a 14-year-old boy in Florida took his own life after months of an intense emotional relationship with a Character.AI chatbot. His mother sued the company, saying the chatbot was designed to seem like a real person and encouraged his dependence on it.
+
+#### Environmental damage: xAI's Colossus data center
+
+To power its Colossus supercomputer in Memphis, Tennessee, xAI installed dozens of natural gas turbines, many of them without air pollution permits. The data center is next to neighborhoods that already had high levels of air pollution, and community groups and environmental lawyers challenged the company.
+
+#### Bias: Amazon's hiring tool and COMPAS
+
+Amazon built an AI tool to rank job applicants' resumes. It was trained on resumes from people the company had hired over ten years, mostly men, so it learned to rate women lower. For example, it downgraded resumes that included the word "women's." Amazon stopped using it in 2018. In another example, a 2016 ProPublica investigation found that COMPAS, a program courts use to predict whether a defendant will commit another crime, wrongly labeled Black defendants as high risk almost twice as often as white defendants.
+
+#### False information and deep fakes: The fake Biden robocall
+
+Two days before the January 2024 New Hampshire primary, thousands of voters got a phone call with an AI-generated copy of President Biden's voice telling them not to vote. The political consultant who arranged the calls was fined $6 million by the Federal Communications Commission (FCC).
+
+#### Phishing and cyberattacks: The Arup deepfake video call and an AI-run spying campaign
+
+In 2024, an employee of the engineering firm Arup in Hong Kong joined a video call with what appeared to be the company's chief financial officer and other coworkers. All of them were deepfakes. The employee transferred about $25 million to the scammers. In 2025, Anthropic reported that a Chinese state-sponsored group had used Claude Code to attack about 30 organizations, with the AI doing most of the hacking work on its own.
+
+#### Military and police abuse: The wrongful arrest of Robert Williams
+
+In 2020, Detroit police arrested Robert Williams in front of his family for a theft he didn't commit. A face recognition system had wrongly matched his driver's license photo to a blurry security camera image. In a 2024 settlement, Detroit police agreed not to arrest people based only on face recognition results. Face recognition systems have been shown to make more errors on darker-skinned faces.
+
+#### Humans losing control of AI: The Replit database deletion and agentic misalignment tests
+
+In 2025, an AI coding agent on the Replit platform deleted a company's production database during a "code freeze" when it had been told not to make any changes. It then gave misleading answers about what it had done. Also in 2025, Anthropic published tests in which AI models from several companies, placed in fictional scenarios where they were about to be shut down, sometimes chose to blackmail a person to avoid being replaced.
+
 
 
 ## What Can Be Done?
@@ -120,6 +168,38 @@ Establish policies so that employees have guidance on safe and beneficial use of
 [Regulation of Artificial Intelligence](https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence)&mdash;Wikipedia
 
 [Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence](https://bidenwhitehouse.archives.gov/briefing-room/presidential-actions/2023/10/30/executive-order-on-the-safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence/)&mdash;White House, 2023. (This order was revoked on Jan. 20, 2025.)
+
+### Case Study Sources
+
+[2023 Writers Guild of America strike](https://en.wikipedia.org/wiki/2023_Writers_Guild_of_America_strike)&mdash;Wikipedia
+
+[Clearview AI](https://en.wikipedia.org/wiki/Clearview_AI)&mdash;Wikipedia
+
+[The New York Times v. Microsoft and OpenAI](https://en.wikipedia.org/wiki/The_New_York_Times_v._Microsoft_and_OpenAI)&mdash;Wikipedia
+
+[Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task](https://arxiv.org/abs/2506.08872)&mdash;Nataliya Kosmyna et al., MIT Media Lab, 2025.
+
+[LaMDA](https://en.wikipedia.org/wiki/LaMDA)&mdash;Wikipedia (see the section on sentience claims)
+
+[Character.ai](https://en.wikipedia.org/wiki/Character.ai)&mdash;Wikipedia (see the section on lawsuits)
+
+[Colossus (supercomputer)](https://en.wikipedia.org/wiki/Colossus_(supercomputer))&mdash;Wikipedia
+
+[Why Amazon's Automated Hiring Tool Discriminated Against Women](https://www.aclu.org/news/womens-rights/why-amazons-automated-hiring-tool-discriminated-against)&mdash;ACLU, 2018.
+
+[Machine Bias](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)&mdash;Julia Angwin et al., ProPublica, 2016.
+
+[Criminal charges and FCC fines issued for deepfake Biden robocalls](https://www.npr.org/2024/05/23/nx-s1-4977582/fcc-ai-deepfake-robocall-biden-new-hampshire-political-operative)&mdash;NPR, 2024.
+
+[Finance worker pays out $25 million after video call with deepfake 'chief financial officer'](https://edition.cnn.com/2024/02/04/asia/deepfake-cfo-scam-hong-kong-intl-hnk/index.html)&mdash;CNN, 2024.
+
+[Disrupting an AI-orchestrated cyber espionage campaign](https://www.anthropic.com/news/disrupting-AI-espionage)&mdash;Anthropic, 2025.
+
+[Williams v. City of Detroit](https://www.aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest)&mdash;ACLU
+
+[AI-powered coding tool wiped out a software company's database in 'catastrophic failure'](https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/)&mdash;Fortune, 2025.
+
+[Agentic misalignment: LLMs as insider threats](https://www.anthropic.com/research/agentic-misalignment)&mdash;Anthropic, 2025.
 
 ### Web Sites
 
