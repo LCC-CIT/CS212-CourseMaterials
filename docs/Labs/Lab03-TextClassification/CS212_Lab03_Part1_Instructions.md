@@ -71,8 +71,8 @@ There are three versions of part 2.
 
 ## Submitting your lab work on Canvas
 
-Zip and upload your Python source files to the Lab 3 Production Version assignment on Canvas. 
-(You will uplod part 2 there too.)
+Zip your Python source files and and upload them to the Lab 3 Production Version assignment on Canvas. 
+(You will upload part 2 there too.)
 
 Notes:
 
