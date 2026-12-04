@@ -1,0 +1,1127 @@
+{
+  "titleText": "Lab04",
+  "textReport": true,
+  "runtimeCheck": "run_check",
+  "execution": {
+    "packages": [
+      "scikit-learn"
+    ]
+  },
+  "supportFilesHelp": "GRADER_DATA.md",
+  "mappings": [
+    {
+      "label": "Code review with \"Prod\" column completed",
+      "type": "code_review",
+      "maxScore": 2
+    },
+    {
+      "label": "Developer’s name, any AI used and the date in comments in each file",
+      "type": "developer_comments",
+      "maxScore": 1,
+      "require": [
+        "name",
+        "date",
+        "ai"
+      ],
+      "scope": "each",
+      "ignoreCommentsBy": [
+        "Brian Bird"
+      ],
+      "ignoreFiles": [
+        "fetch_*.py"
+      ]
+    },
+    {
+      "label": "Runs without errors with uv run",
+      "type": "run_check",
+      "maxScore": 2,
+      "runId": "program"
+    },
+    {
+      "label": "Follows Python coding conventions and best practices",
+      "type": "lint",
+      "maxScore": 2,
+      "severity": "warnings",
+      "partId": "program"
+    },
+    {
+      "label": "Uses the starter code to load the data with relative paths",
+      "type": "feature",
+      "maxScore": 1,
+      "featureId": "p_load",
+      "failMsg": "Does not load the data with the starter code and a relative path"
+    },
+    {
+      "label": "Uses a Pipeline with a TfidfVectorizer and a LogisticRegression, with steps named \"tfidf\" and \"clf\"",
+      "type": "feature",
+      "maxScore": 2,
+      "featureId": "p_pipeline",
+      "failMsg": "No Pipeline with \"tfidf\" and \"clf\" steps"
+    },
+    {
+      "label": "Keeps the test data out of training and tuning (A: split by question; B: make_imbalanced on both sets; C: a validation set)",
+      "type": "feature",
+      "maxScore": 2,
+      "featureId": "p_split",
+      "failMsg": "The data is not split as the instructions say"
+    },
+    {
+      "label": "Baseline: prints a classification_report and a confusion_matrix (and the version's other measures)",
+      "type": "feature",
+      "maxScore": 2,
+      "featureId": "p_baseline",
+      "failMsg": "Baseline measures missing"
+    },
+    {
+      "label": "Experiments done and their results printed (A: features and top words; B: class_weight and macro F1; C: class_weight and thresholds)",
+      "type": "feature",
+      "maxScore": 3,
+      "featureId": "p_experiments",
+      "failMsg": "Experiments missing"
+    },
+    {
+      "label": "Uses GridSearchCV and prints the best settings and the cross-validation score",
+      "type": "feature",
+      "maxScore": 3,
+      "featureId": "p_grid",
+      "failMsg": "No grid search with the settings the instructions give"
+    },
+    {
+      "label": "Measures the tuned model with a classification_report and a confusion_matrix",
+      "type": "llm_check",
+      "maxScore": 2,
+      "partId": "program",
+      "include": [
+        "run"
+      ],
+      "criterion": "The tuned (best) model from the grid search is measured as the instructions for this version say, printing a classification_report and a confusion_matrix",
+      "guidance": "Version A: the accuracy of the tuned model on the wiki_csai test set, then the accuracy, classification_report and confusion_matrix for all of open_qa.jsonl. Version B: the report and matrix of the best model on the test set. Version C: one final run of the chosen model and threshold on the test set, with a report and matrix (models and thresholds compared on the validation set, not the test set). Full credit: done as described and printed. Partial credit: some of it, or measured on the wrong data. 0: not done. Suggest a score up to 2."
+    },
+    {
+      "label": "Error analysis: prints wrongly classified examples",
+      "type": "llm_check",
+      "maxScore": 2,
+      "partId": "program",
+      "include": [
+        "run"
+      ],
+      "criterion": "The program prints wrongly classified examples for error analysis, as the instructions for this version say",
+      "guidance": "Version A: five wiki_csai test answers the tuned model got wrong, with the true and predicted labels. Version B: five test messages from the Security department sent to another department, with the chosen department and original intent, and a count of the most common (intent, true department, predicted department) mistakes. Version C: five false negatives and five false positives from the test set. Full credit: done and printed. Partial credit: some of it. 0: none. Suggest a score up to 2."
+    },
+    {
+      "label": "Comments answer the questions in each step, and the answers match the printed results",
+      "type": "llm_check",
+      "maxScore": 4,
+      "partId": "program",
+      "include": [
+        "run"
+      ],
+      "criterion": "Comments in the program answer the questions asked in each step of the instructions, and the answers agree with what the program prints",
+      "guidance": "Check each step of this version's instructions that asks a question, and whether a comment answers it sensibly. Use the program output, where given, to check that numbers quoted in the comments match. The accuracy itself is not graded. Full credit: every question answered with reasons that fit the results. Partial credit: some questions unanswered, or answers that are thin or contradict the output. 0: no answers. Suggest a score up to 4."
+    }
+  ],
+  "variations": {
+    "A": {
+      "appName": "ChatGPT vs. Human",
+      "overrides": {
+        "analysis": {
+          "features": [
+            {
+              "id": "p_load",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "load_hc3\\s*\\("
+                  },
+                  {
+                    "regex": "wiki_csai\\.jsonl",
+                    "label": "wiki_csai.jsonl"
+                  },
+                  {
+                    "not": {
+                      "regex": "[\"'](?:[A-Za-z]:[\\\\/]|/(?:Users|home|mnt)/)",
+                      "label": "an absolute path"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_pipeline",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "Pipeline\\s*\\("
+                  },
+                  {
+                    "regex": "[\"']tfidf[\"']\\s*,\\s*TfidfVectorizer\\s*\\(",
+                    "label": "a \"tfidf\" step with TfidfVectorizer()"
+                  },
+                  {
+                    "regex": "[\"']clf[\"']\\s*,\\s*LogisticRegression\\s*\\(",
+                    "label": "a \"clf\" step with LogisticRegression()"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_split",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "train_test_split\\s*\\("
+                  },
+                  {
+                    "regex": "make_samples\\s*\\([^)]*train",
+                    "label": "make_samples() for the training questions"
+                  },
+                  {
+                    "regex": "make_samples\\s*\\([^)]*test",
+                    "label": "make_samples() for the test questions"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_baseline",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "classification_report\\s*\\("
+                  },
+                  {
+                    "regex": "confusion_matrix\\s*\\("
+                  },
+                  {
+                    "regex": "accuracy_score\\s*\\(|\\.score\\s*\\(",
+                    "label": "the accuracy (accuracy_score() or .score())"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_experiments",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "cross_val_score\\s*\\("
+                  },
+                  {
+                    "regex": "\\.mean\\s*\\(",
+                    "label": ".mean()"
+                  },
+                  {
+                    "regex": "\\.std\\s*\\(",
+                    "label": ".std()"
+                  },
+                  {
+                    "regex": "ngram_range\\s*=\\s*\\(\\s*1\\s*,\\s*2\\s*\\)",
+                    "label": "ngram_range=(1, 2)"
+                  },
+                  {
+                    "regex": "analyzer\\s*=\\s*[\"']char(_wb)?[\"']",
+                    "label": "analyzer=\"char\""
+                  },
+                  {
+                    "regex": "stop_words\\s*=\\s*[\"']english[\"']",
+                    "label": "stop_words=\"english\""
+                  },
+                  {
+                    "regex": "coef_",
+                    "label": "coef_ (the top words)"
+                  },
+                  {
+                    "regex": "get_feature_names_out\\s*\\(",
+                    "label": "get_feature_names_out()"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_grid",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "GridSearchCV\\s*\\("
+                  },
+                  {
+                    "regex": "best_params_",
+                    "label": "best_params_"
+                  },
+                  {
+                    "regex": "best_score_|cv_results_",
+                    "label": "best_score_"
+                  },
+                  {
+                    "regex": "tfidf__ngram_range",
+                    "label": "tfidf__ngram_range"
+                  },
+                  {
+                    "regex": "tfidf__min_df",
+                    "label": "tfidf__min_df"
+                  },
+                  {
+                    "regex": "clf__C\\b",
+                    "label": "clf__C"
+                  },
+                  {
+                    "regex": "cv\\s*=\\s*5\\b",
+                    "label": "cv=5"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "lint": {
+          "exclude": [
+            "fetch_data.py"
+          ],
+          "parts": [
+            {
+              "id": "program",
+              "filePattern": "load_hc3|wiki_csai"
+            }
+          ]
+        },
+        "runCheck": [
+          {
+            "id": "program",
+            "partId": "program",
+            "timeoutMs": 300000,
+            "supportFiles": [
+              {
+                "from": "grader_data/hc3/data",
+                "to": "data",
+                "link": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "B": {
+      "appName": "Routing Customer Messages to Departments",
+      "overrides": {
+        "analysis": {
+          "features": [
+            {
+              "id": "p_load",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "load_messages\\s*\\("
+                  },
+                  {
+                    "regex": "train\\.csv",
+                    "label": "train.csv"
+                  },
+                  {
+                    "regex": "test\\.csv",
+                    "label": "test.csv"
+                  },
+                  {
+                    "not": {
+                      "regex": "[\"'](?:[A-Za-z]:[\\\\/]|/(?:Users|home|mnt)/)",
+                      "label": "an absolute path"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_pipeline",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "Pipeline\\s*\\("
+                  },
+                  {
+                    "regex": "[\"']tfidf[\"']\\s*,\\s*TfidfVectorizer\\s*\\(",
+                    "label": "a \"tfidf\" step with TfidfVectorizer()"
+                  },
+                  {
+                    "regex": "[\"']clf[\"']\\s*,\\s*LogisticRegression\\s*\\(",
+                    "label": "a \"clf\" step with LogisticRegression()"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_split",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "make_imbalanced\\s*\\([^)]*train",
+                    "label": "make_imbalanced() on the training data"
+                  },
+                  {
+                    "regex": "make_imbalanced\\s*\\([^)]*test",
+                    "label": "make_imbalanced() on the test data"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_baseline",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "classification_report\\s*\\("
+                  },
+                  {
+                    "regex": "confusion_matrix\\s*\\("
+                  },
+                  {
+                    "regex": "accuracy_score\\s*\\(|\\.score\\s*\\(",
+                    "label": "the accuracy (accuracy_score() or .score())"
+                  },
+                  {
+                    "regex": "labels\\s*=\\s*DEPARTMENT_NAMES",
+                    "label": "labels=DEPARTMENT_NAMES"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_experiments",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "class_weight\\s*=\\s*[\"']balanced[\"']",
+                    "label": "class_weight=\"balanced\""
+                  },
+                  {
+                    "regex": "f1_score\\s*\\("
+                  },
+                  {
+                    "regex": "average\\s*=\\s*[\"']macro[\"']",
+                    "label": "average=\"macro\""
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_grid",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "GridSearchCV\\s*\\("
+                  },
+                  {
+                    "regex": "best_params_",
+                    "label": "best_params_"
+                  },
+                  {
+                    "regex": "best_score_|cv_results_",
+                    "label": "best_score_"
+                  },
+                  {
+                    "regex": "tfidf__ngram_range",
+                    "label": "tfidf__ngram_range"
+                  },
+                  {
+                    "regex": "tfidf__min_df",
+                    "label": "tfidf__min_df"
+                  },
+                  {
+                    "regex": "clf__C\\b",
+                    "label": "clf__C"
+                  },
+                  {
+                    "regex": "cv\\s*=\\s*3\\b",
+                    "label": "cv=3"
+                  },
+                  {
+                    "regex": "scoring\\s*=\\s*[\"']f1_macro[\"']",
+                    "label": "scoring=\"f1_macro\""
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "lint": {
+          "exclude": [
+            "fetch_data.py"
+          ],
+          "parts": [
+            {
+              "id": "program",
+              "filePattern": "make_imbalanced|DEPARTMENT_OF"
+            }
+          ]
+        },
+        "runCheck": [
+          {
+            "id": "program",
+            "partId": "program",
+            "timeoutMs": 300000,
+            "supportFiles": [
+              {
+                "from": "grader_data/banking77/data",
+                "to": "data",
+                "link": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "C": {
+      "appName": "Finding Medical Requests in Disaster Messages",
+      "overrides": {
+        "analysis": {
+          "features": [
+            {
+              "id": "p_load",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "load_messages\\s*\\("
+                  },
+                  {
+                    "regex": "disaster_messages\\.csv",
+                    "label": "disaster_messages.csv"
+                  },
+                  {
+                    "not": {
+                      "regex": "[\"'](?:[A-Za-z]:[\\\\/]|/(?:Users|home|mnt)/)",
+                      "label": "an absolute path"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_pipeline",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "Pipeline\\s*\\("
+                  },
+                  {
+                    "regex": "[\"']tfidf[\"']\\s*,\\s*TfidfVectorizer\\s*\\(",
+                    "label": "a \"tfidf\" step with TfidfVectorizer()"
+                  },
+                  {
+                    "regex": "[\"']clf[\"']\\s*,\\s*LogisticRegression\\s*\\(",
+                    "label": "a \"clf\" step with LogisticRegression()"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_split",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "train_test_split\\s*\\("
+                  },
+                  {
+                    "regex": "stratify\\s*=",
+                    "label": "stratify="
+                  },
+                  {
+                    "regex": "(?:predict|predict_proba|score)\\s*\\(\\s*val\\w*",
+                    "label": "measurements on the validation set"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_baseline",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "classification_report\\s*\\("
+                  },
+                  {
+                    "regex": "confusion_matrix\\s*\\("
+                  },
+                  {
+                    "regex": "always_no|DummyClassifier\\s*\\(",
+                    "label": "the \"always no\" classifier"
+                  },
+                  {
+                    "regex": "precision_score\\s*\\("
+                  },
+                  {
+                    "regex": "recall_score\\s*\\("
+                  },
+                  {
+                    "regex": "zero_division\\s*=",
+                    "label": "zero_division="
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_experiments",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "class_weight\\s*=\\s*[\"']balanced[\"']",
+                    "label": "class_weight=\"balanced\""
+                  },
+                  {
+                    "regex": "predict_proba\\s*\\("
+                  },
+                  {
+                    "regex": "precision_score\\s*\\("
+                  },
+                  {
+                    "regex": "recall_score\\s*\\("
+                  },
+                  {
+                    "regex": "f1_score\\s*\\("
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_grid",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "GridSearchCV\\s*\\("
+                  },
+                  {
+                    "regex": "best_params_",
+                    "label": "best_params_"
+                  },
+                  {
+                    "regex": "best_score_|cv_results_",
+                    "label": "best_score_"
+                  },
+                  {
+                    "regex": "tfidf__ngram_range",
+                    "label": "tfidf__ngram_range"
+                  },
+                  {
+                    "regex": "tfidf__min_df",
+                    "label": "tfidf__min_df"
+                  },
+                  {
+                    "regex": "clf__C\\b",
+                    "label": "clf__C"
+                  },
+                  {
+                    "regex": "cv\\s*=\\s*3\\b",
+                    "label": "cv=3"
+                  },
+                  {
+                    "regex": "scoring\\s*=\\s*[\"']f1[\"']",
+                    "label": "scoring=\"f1\""
+                  },
+                  {
+                    "regex": "clf__class_weight",
+                    "label": "clf__class_weight"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "lint": {
+          "exclude": [
+            "fetch_data.py"
+          ],
+          "parts": [
+            {
+              "id": "program",
+              "filePattern": "medical_help|disaster_messages"
+            }
+          ]
+        },
+        "runCheck": [
+          {
+            "id": "program",
+            "partId": "program",
+            "timeoutMs": 300000,
+            "supportFiles": [
+              {
+                "from": "grader_data/disaster/disaster_messages.csv",
+                "to": "disaster_messages.csv"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "analysis": {
+    "features": [
+      {
+        "id": "p_load",
+        "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+        "sameFile": true,
+        "match": {
+          "anyOf": [
+            {
+              "allOf": [
+                {
+                  "regex": "load_hc3\\s*\\("
+                },
+                {
+                  "regex": "wiki_csai\\.jsonl",
+                  "label": "wiki_csai.jsonl"
+                },
+                {
+                  "not": {
+                    "regex": "[\"'](?:[A-Za-z]:[\\\\/]|/(?:Users|home|mnt)/)",
+                    "label": "an absolute path"
+                  }
+                }
+              ]
+            },
+            {
+              "allOf": [
+                {
+                  "regex": "load_messages\\s*\\("
+                },
+                {
+                  "regex": "train\\.csv",
+                  "label": "train.csv"
+                },
+                {
+                  "regex": "test\\.csv",
+                  "label": "test.csv"
+                },
+                {
+                  "not": {
+                    "regex": "[\"'](?:[A-Za-z]:[\\\\/]|/(?:Users|home|mnt)/)",
+                    "label": "an absolute path"
+                  }
+                }
+              ]
+            },
+            {
+              "allOf": [
+                {
+                  "regex": "load_messages\\s*\\("
+                },
+                {
+                  "regex": "disaster_messages\\.csv",
+                  "label": "disaster_messages.csv"
+                },
+                {
+                  "not": {
+                    "regex": "[\"'](?:[A-Za-z]:[\\\\/]|/(?:Users|home|mnt)/)",
+                    "label": "an absolute path"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "p_pipeline",
+        "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+        "sameFile": true,
+        "match": {
+          "allOf": [
+            {
+              "regex": "Pipeline\\s*\\("
+            },
+            {
+              "regex": "[\"']tfidf[\"']\\s*,\\s*TfidfVectorizer\\s*\\(",
+              "label": "a \"tfidf\" step with TfidfVectorizer()"
+            },
+            {
+              "regex": "[\"']clf[\"']\\s*,\\s*LogisticRegression\\s*\\(",
+              "label": "a \"clf\" step with LogisticRegression()"
+            }
+          ]
+        }
+      },
+      {
+        "id": "p_split",
+        "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+        "sameFile": true,
+        "match": {
+          "anyOf": [
+            {
+              "allOf": [
+                {
+                  "regex": "train_test_split\\s*\\("
+                },
+                {
+                  "regex": "make_samples\\s*\\([^)]*train",
+                  "label": "make_samples() for the training questions"
+                },
+                {
+                  "regex": "make_samples\\s*\\([^)]*test",
+                  "label": "make_samples() for the test questions"
+                }
+              ]
+            },
+            {
+              "allOf": [
+                {
+                  "regex": "make_imbalanced\\s*\\([^)]*train",
+                  "label": "make_imbalanced() on the training data"
+                },
+                {
+                  "regex": "make_imbalanced\\s*\\([^)]*test",
+                  "label": "make_imbalanced() on the test data"
+                }
+              ]
+            },
+            {
+              "allOf": [
+                {
+                  "regex": "train_test_split\\s*\\("
+                },
+                {
+                  "regex": "stratify\\s*=",
+                  "label": "stratify="
+                },
+                {
+                  "regex": "(?:predict|predict_proba|score)\\s*\\(\\s*val\\w*",
+                  "label": "measurements on the validation set"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "p_baseline",
+        "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+        "sameFile": true,
+        "match": {
+          "anyOf": [
+            {
+              "allOf": [
+                {
+                  "regex": "classification_report\\s*\\("
+                },
+                {
+                  "regex": "confusion_matrix\\s*\\("
+                },
+                {
+                  "regex": "accuracy_score\\s*\\(|\\.score\\s*\\(",
+                  "label": "the accuracy (accuracy_score() or .score())"
+                }
+              ]
+            },
+            {
+              "allOf": [
+                {
+                  "regex": "classification_report\\s*\\("
+                },
+                {
+                  "regex": "confusion_matrix\\s*\\("
+                },
+                {
+                  "regex": "accuracy_score\\s*\\(|\\.score\\s*\\(",
+                  "label": "the accuracy (accuracy_score() or .score())"
+                },
+                {
+                  "regex": "labels\\s*=\\s*DEPARTMENT_NAMES",
+                  "label": "labels=DEPARTMENT_NAMES"
+                }
+              ]
+            },
+            {
+              "allOf": [
+                {
+                  "regex": "classification_report\\s*\\("
+                },
+                {
+                  "regex": "confusion_matrix\\s*\\("
+                },
+                {
+                  "regex": "always_no|DummyClassifier\\s*\\(",
+                  "label": "the \"always no\" classifier"
+                },
+                {
+                  "regex": "precision_score\\s*\\("
+                },
+                {
+                  "regex": "recall_score\\s*\\("
+                },
+                {
+                  "regex": "zero_division\\s*=",
+                  "label": "zero_division="
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "p_experiments",
+        "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+        "sameFile": true,
+        "match": {
+          "anyOf": [
+            {
+              "allOf": [
+                {
+                  "regex": "cross_val_score\\s*\\("
+                },
+                {
+                  "regex": "\\.mean\\s*\\(",
+                  "label": ".mean()"
+                },
+                {
+                  "regex": "\\.std\\s*\\(",
+                  "label": ".std()"
+                },
+                {
+                  "regex": "ngram_range\\s*=\\s*\\(\\s*1\\s*,\\s*2\\s*\\)",
+                  "label": "ngram_range=(1, 2)"
+                },
+                {
+                  "regex": "analyzer\\s*=\\s*[\"']char(_wb)?[\"']",
+                  "label": "analyzer=\"char\""
+                },
+                {
+                  "regex": "stop_words\\s*=\\s*[\"']english[\"']",
+                  "label": "stop_words=\"english\""
+                },
+                {
+                  "regex": "coef_",
+                  "label": "coef_ (the top words)"
+                },
+                {
+                  "regex": "get_feature_names_out\\s*\\(",
+                  "label": "get_feature_names_out()"
+                }
+              ]
+            },
+            {
+              "allOf": [
+                {
+                  "regex": "class_weight\\s*=\\s*[\"']balanced[\"']",
+                  "label": "class_weight=\"balanced\""
+                },
+                {
+                  "regex": "f1_score\\s*\\("
+                },
+                {
+                  "regex": "average\\s*=\\s*[\"']macro[\"']",
+                  "label": "average=\"macro\""
+                }
+              ]
+            },
+            {
+              "allOf": [
+                {
+                  "regex": "class_weight\\s*=\\s*[\"']balanced[\"']",
+                  "label": "class_weight=\"balanced\""
+                },
+                {
+                  "regex": "predict_proba\\s*\\("
+                },
+                {
+                  "regex": "precision_score\\s*\\("
+                },
+                {
+                  "regex": "recall_score\\s*\\("
+                },
+                {
+                  "regex": "f1_score\\s*\\("
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "p_grid",
+        "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+        "sameFile": true,
+        "match": {
+          "anyOf": [
+            {
+              "allOf": [
+                {
+                  "regex": "GridSearchCV\\s*\\("
+                },
+                {
+                  "regex": "best_params_",
+                  "label": "best_params_"
+                },
+                {
+                  "regex": "best_score_|cv_results_",
+                  "label": "best_score_"
+                },
+                {
+                  "regex": "tfidf__ngram_range",
+                  "label": "tfidf__ngram_range"
+                },
+                {
+                  "regex": "tfidf__min_df",
+                  "label": "tfidf__min_df"
+                },
+                {
+                  "regex": "clf__C\\b",
+                  "label": "clf__C"
+                },
+                {
+                  "regex": "cv\\s*=\\s*5\\b",
+                  "label": "cv=5"
+                }
+              ]
+            },
+            {
+              "allOf": [
+                {
+                  "regex": "GridSearchCV\\s*\\("
+                },
+                {
+                  "regex": "best_params_",
+                  "label": "best_params_"
+                },
+                {
+                  "regex": "best_score_|cv_results_",
+                  "label": "best_score_"
+                },
+                {
+                  "regex": "tfidf__ngram_range",
+                  "label": "tfidf__ngram_range"
+                },
+                {
+                  "regex": "tfidf__min_df",
+                  "label": "tfidf__min_df"
+                },
+                {
+                  "regex": "clf__C\\b",
+                  "label": "clf__C"
+                },
+                {
+                  "regex": "cv\\s*=\\s*3\\b",
+                  "label": "cv=3"
+                },
+                {
+                  "regex": "scoring\\s*=\\s*[\"']f1_macro[\"']",
+                  "label": "scoring=\"f1_macro\""
+                }
+              ]
+            },
+            {
+              "allOf": [
+                {
+                  "regex": "GridSearchCV\\s*\\("
+                },
+                {
+                  "regex": "best_params_",
+                  "label": "best_params_"
+                },
+                {
+                  "regex": "best_score_|cv_results_",
+                  "label": "best_score_"
+                },
+                {
+                  "regex": "tfidf__ngram_range",
+                  "label": "tfidf__ngram_range"
+                },
+                {
+                  "regex": "tfidf__min_df",
+                  "label": "tfidf__min_df"
+                },
+                {
+                  "regex": "clf__C\\b",
+                  "label": "clf__C"
+                },
+                {
+                  "regex": "cv\\s*=\\s*3\\b",
+                  "label": "cv=3"
+                },
+                {
+                  "regex": "scoring\\s*=\\s*[\"']f1[\"']",
+                  "label": "scoring=\"f1\""
+                },
+                {
+                  "regex": "clf__class_weight",
+                  "label": "clf__class_weight"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "lint": {
+    "exclude": [
+      "fetch_data.py"
+    ],
+    "parts": [
+      {
+        "id": "program"
+      }
+    ]
+  },
+  "runCheck": [
+    {
+      "id": "program",
+      "partId": "program",
+      "timeoutMs": 300000
+    }
+  ],
+  "calibration": {
+    "solution": {
+      "A": "../../../CS212-LabSolutions/Lab04/calibration/solution/A",
+      "B": "../../../CS212-LabSolutions/Lab04/calibration/solution/B",
+      "C": "../../../CS212-LabSolutions/Lab04/calibration/solution/C"
+    },
+    "starter": {
+      "A": "../../../CS212-LabSolutions/Lab04/calibration/starter/A",
+      "B": "../../../CS212-LabSolutions/Lab04/calibration/starter/B",
+      "C": "../../../CS212-LabSolutions/Lab04/calibration/starter/C"
+    }
+  },
+  "llmCheck": {
+    "provider": "openai",
+    "baseUrl": "https://api.deepseek.com",
+    "model": "deepseek-flash",
+    "concurrency": 4,
+    "instructions": {
+      "A": "../../docs/Labs/Lab04-ClassifierEvaluation/GroupA/CS212_Lab04_Instructions_GroupA.md",
+      "B": "../../docs/Labs/Lab04-ClassifierEvaluation/GroupB/CS212_Lab04_Instructions_GroupB.md",
+      "C": "../../docs/Labs/Lab04-ClassifierEvaluation/GroupC/CS212_Lab04_Instructions_GroupC.md"
+    }
+  },
+  "_note": "No rubric spreadsheet exists yet for Lab 4, so this lab writes text reports (textReport: true); the rows and points follow CS212_CodeReviewForm-Lab04.docx and are placeholders until the rubric is made (then add rubricName and a cell/commentCell per row, and set textReport to false). The data each version reads is in grader_data/ (git-ignored; see GRADER_DATA.md). The program is found by lint.parts (filePattern per version), never fetch_data.py. llm_check rows use DeepSeek (sends student code, names redacted) and see the start of the program output (include: run). calibration points at the instructor solutions in the separate CS212-LabSolutions repo (cloned beside this one), generated there by Lab04/tools/make_calibration.py; never copy them into this repo."
+}
