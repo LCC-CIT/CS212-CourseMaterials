@@ -55,12 +55,12 @@ By the end of this week you will:
 
 ## Things to Do This Week
 
-- Sunday 12/6 through Tuesday 12/8
-  - Final Quiz available online.
-- Monday 12/7
-  - Submit the term project production version.
-- Tuesday 12/8
-  - Term project presentations. Read the [Term Project Presentation Guidelines](../Labs/TermProject/CS212-TermProjectPresentationGuide.html).
+- Sunday 12/6 through Tuesday 12/8: Final Quiz available online.  
+  *Take the quiz online from home or any location.* 
+  *You are on your honor not to use any resources other than your one page of notes.* 
+  *Do not use the internet, AI, or help from another person.*
+- Monday 12/7: Submit the term project production version.
+- Tuesday 12/8: Term project presentations. Read the [Term Project Presentation Guidelines](../Labs/TermProject/CS212-TermProjectPresentationGuide.html).
 
 - **Last day for submissions**: Any late assignments are due by the end of the day on **Thursday, 12/10**.
 
