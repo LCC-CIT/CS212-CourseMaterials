@@ -91,7 +91,7 @@ By the end of this week you will:
 
 **Next week (finals week):**
 
-- Monday 12/5 through Tuesday 12/8
+- Sunday 12/6 through Tuesday 12/8
   - Final Quiz available online.
 - Monday 12/7
   - Term project production version.
