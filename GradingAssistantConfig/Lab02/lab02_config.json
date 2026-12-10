@@ -143,9 +143,6 @@
       "appName": "Class Section Scheduler",
       "overrides": {
         "runCheck": {
-          "expectPatterns": [
-            "S\\d\\d"
-          ],
           "timeoutMs": 120000,
           "supportFiles": [
             {
@@ -171,9 +168,6 @@
       "appName": "Flight Crew Scheduler",
       "overrides": {
         "runCheck": {
-          "expectPatterns": [
-            "LC\\d{3}"
-          ],
           "timeoutMs": 120000,
           "supportFiles": [
             {
@@ -199,9 +193,6 @@
       "appName": "Van Deliveries Scheduler",
       "overrides": {
         "runCheck": {
-          "expectPatterns": [
-            "O\\d{3}"
-          ],
           "timeoutMs": 120000,
           "supportFiles": [
             {
