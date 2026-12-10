@@ -1,0 +1,316 @@
+{
+  "titleText": "Lab02",
+  "rubricName": "../../docs/Labs/Lab02-ConstraintSolvers/CS212_Lab02_Rubric.ods",
+  "graderCell": "E1",
+  "codeReview": {
+    "groupCell": "B9"
+  },
+  "runtimeCheck": "run_check",
+  "execution": {
+    "packages": [
+      "z3-solver"
+    ]
+  },
+  "mappings": [
+    {
+      "label": "Code review with \"Prod\" column completed",
+      "cell": "C6",
+      "commentCell": "E6",
+      "type": "code_review",
+      "maxScore": 2
+    },
+    {
+      "label": "Developer’s name, any AI used and the date in comments in each file",
+      "cell": "C10",
+      "commentCell": "E10",
+      "type": "developer_comments",
+      "maxScore": 1,
+      "require": [
+        "name",
+        "date",
+        "ai"
+      ],
+      "scope": "each",
+      "ignoreCommentsBy": [
+        "Brian Bird"
+      ]
+    },
+    {
+      "label": "No syntax errors in the IDE and runs without errors from the project folder (uv run main.py)",
+      "cell": "C11",
+      "commentCell": "E11",
+      "type": "run_check",
+      "maxScore": 2
+    },
+    {
+      "label": "Uses best practices and good coding style",
+      "type": "lint",
+      "cell": "C12",
+      "maxScore": 2,
+      "severity": "warnings",
+      "commentCell": "E12"
+    },
+    {
+      "label": "Loads the CSV files from the Data folder into lists of dictionaries, converts numbers to int and splits semicolon lists",
+      "type": "feature",
+      "cell": "C13",
+      "featureId": "load_csv",
+      "minCount": 1,
+      "maxScore": 3,
+      "commentCell": "E13"
+    },
+    {
+      "label": "Creates three Z3 Int decision variables for each section, flight or delivery: its time slot, its instructor, crew or driver, and its classroom, aircraft or van",
+      "type": "feature",
+      "cell": "C14",
+      "featureId": "z3_int_vars",
+      "minCount": 1,
+      "maxScore": 3,
+      "commentCell": "E14"
+    },
+    {
+      "label": "Has correct constraints for all six rules: domain, the two conflict groups, qualification, workload (counted with Sum and If) and time_window",
+      "type": "llm_check",
+      "cell": "C15",
+      "maxScore": 8,
+      "criterion": "Does the program add correct Z3 constraints for all six scheduling rules: domain, the two conflict groups (room/aircraft/van and instructor/crew/driver), qualification, workload (counted with Sum and If) and time_window?",
+      "guidance": "Full: all six rule groups are present and correct (domain bounds every slot, person and resource index; no two items share a resource or a person in the same slot; each person is qualified; Sum of If counts stay within max limits; each slot is within earliest_slot..latest_slot). Partial: about 1 point off for each rule that is missing or wrong. None: no constraints, or not done with Z3.",
+      "commentCell": "E15"
+    },
+    {
+      "label": "Uses a Z3 Solver, returns the schedule as a list of dictionaries and prints it as a readable table sorted by time slot",
+      "type": "feature",
+      "cell": "C16",
+      "featureId": "solver_table",
+      "minCount": 1,
+      "maxScore": 3,
+      "commentCell": "E16"
+    },
+    {
+      "label": "Prints a helpful message when the solver times out (the result is unknown)",
+      "type": "feature",
+      "cell": "C17",
+      "featureId": "timeout_message",
+      "minCount": 1,
+      "maxScore": 1,
+      "commentCell": "E17"
+    },
+    {
+      "label": "Has one tracking flag (a Z3 Bool) for each constraint group, adds every constraint as Implies(flag, constraint) and calls check() with the flags as assumptions",
+      "type": "feature",
+      "cell": "C18",
+      "featureId": "tracking_flags",
+      "minCount": 1,
+      "maxScore": 3,
+      "commentCell": "E18"
+    },
+    {
+      "label": "Has an unsolvable_data folder with three data sets that each break a different rule, and prints the conflicting groups from the unsat core for each one",
+      "type": "path_exists",
+      "cell": "C19",
+      "maxScore": 3,
+      "pathPattern": "unsolvable_data/.+\\.csv$",
+      "commentCell": "E19"
+    },
+    {
+      "label": "Keeps the Z3 model and solving code in its own module, separate from file loading and from user input and output",
+      "type": "llm_check",
+      "cell": "C20",
+      "maxScore": 2,
+      "criterion": "Is the Z3 model and solving code in its own module, separate from the CSV file loading and from user input and output?",
+      "guidance": "Full: the Z3 model and solving are in a module of their own with no input() or print() and no file reading; loading and output are in other modules. Partial (1): the Z3 code is in a separate function or module but still mixed with file loading or printing. None: everything is in one module.",
+      "commentCell": "E20"
+    },
+    {
+      "label": "Has a test module with a function that checks a schedule against all six rules in plain Python (without Z3)",
+      "type": "llm_check",
+      "cell": "C21",
+      "maxScore": 3,
+      "criterion": "Is there a test module with a function that checks a schedule against all six rules in plain Python, without using Z3?",
+      "guidance": "Full: a test module has a checker function (no Z3 calls) that tests all six rules on a schedule. Partial: the checker covers only some of the rules, or uses Z3. None: no test module or no checker function.",
+      "commentCell": "E21"
+    },
+    {
+      "label": "Tests that the schedule from the real data passes every rule, that each unsolvable data set is unsat with the expected group in the core, and that the checker catches a broken schedule; all tests pass",
+      "cell": "C22",
+      "commentCell": "E22",
+      "type": "test_check",
+      "maxScore": 4
+    }
+  ],
+  "variations": {
+    "A": {
+      "appName": "Class Section Scheduler",
+      "overrides": {
+        "runCheck": {
+          "expectPatterns": [
+            "S\\d\\d"
+          ],
+          "timeoutMs": 120000,
+          "supportFiles": [
+            {
+              "from": "../../docs/Labs/Lab02-ConstraintSolvers/GroupA-V2-Data",
+              "to": "Data"
+            }
+          ]
+        },
+        "testCheck": {
+          "mode": "script",
+          "entry": "test_scheduler.py",
+          "minTests": 5,
+          "timeoutMs": 180000,
+          "supportFiles": [
+            {
+              "from": "../../docs/Labs/Lab02-ConstraintSolvers/GroupA-V2-Data",
+              "to": "Data"
+            }
+          ]
+        }
+      }
+    },
+    "B": {
+      "appName": "Flight Crew Scheduler",
+      "overrides": {
+        "runCheck": {
+          "expectPatterns": [
+            "LC\\d{3}"
+          ],
+          "timeoutMs": 120000,
+          "supportFiles": [
+            {
+              "from": "../../docs/Labs/Lab02-ConstraintSolvers/GroupB-V2-Data",
+              "to": "Data"
+            }
+          ]
+        },
+        "testCheck": {
+          "mode": "script",
+          "entry": "test_scheduler.py",
+          "minTests": 5,
+          "timeoutMs": 180000,
+          "supportFiles": [
+            {
+              "from": "../../docs/Labs/Lab02-ConstraintSolvers/GroupB-V2-Data",
+              "to": "Data"
+            }
+          ]
+        }
+      }
+    },
+    "C": {
+      "appName": "Van Deliveries Scheduler",
+      "overrides": {
+        "runCheck": {
+          "expectPatterns": [
+            "O\\d{3}"
+          ],
+          "timeoutMs": 120000,
+          "supportFiles": [
+            {
+              "from": "../../docs/Labs/Lab02-ConstraintSolvers/GroupC-V2-Data",
+              "to": "Data"
+            }
+          ]
+        },
+        "testCheck": {
+          "mode": "script",
+          "entry": "test_scheduler.py",
+          "minTests": 5,
+          "timeoutMs": 180000,
+          "supportFiles": [
+            {
+              "from": "../../docs/Labs/Lab02-ConstraintSolvers/GroupC-V2-Data",
+              "to": "Data"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "calibration": {
+    "solution": {
+      "A": "../../../CS212-LabSolutions/Lab02/GroupA-V2",
+      "B": "../../../CS212-LabSolutions/Lab02/GroupB-V2",
+      "C": "../../../CS212-LabSolutions/Lab02/GroupC-V2"
+    }
+  },
+  "llmCheck": {
+    "provider": "openrouter",
+    "baseUrl": "https://openrouter.ai/api/v1",
+    "model": "~deepseek/deepseek-flash-latest",
+    "concurrency": 4,
+    "instructions": {
+      "A": "../../docs/Labs/Lab02-ConstraintSolvers/CS212_Lab02_Instructions_GroupA-V2.md",
+      "B": "../../docs/Labs/Lab02-ConstraintSolvers/CS212_Lab02_Instructions_GroupB-V2.md",
+      "C": "../../docs/Labs/Lab02-ConstraintSolvers/CS212_Lab02_Instructions_GroupC-V2.md"
+    }
+  },
+  "analysis": {
+    "features": [
+      {
+        "id": "load_csv",
+        "match": {
+          "allOf": [
+            {
+              "regex": "DictReader|csv\\.reader"
+            },
+            {
+              "regex": "\\.split\\(\\s*['\"];['\"]"
+            },
+            {
+              "regex": "\\bint\\s*\\("
+            }
+          ]
+        },
+        "fileRegex": "\\.py$"
+      },
+      {
+        "id": "z3_int_vars",
+        "regex": "\\bInts?\\s*\\(",
+        "fileRegex": "\\.py$"
+      },
+      {
+        "id": "solver_table",
+        "match": {
+          "allOf": [
+            {
+              "regex": "Solver\\s*\\("
+            },
+            {
+              "regex": "\\.model\\s*\\("
+            },
+            {
+              "regex": "sorted\\s*\\(|\\.sort\\s*\\("
+            }
+          ]
+        },
+        "fileRegex": "\\.py$"
+      },
+      {
+        "id": "timeout_message",
+        "regex": "\\bunknown\\b",
+        "fileRegex": "\\.py$"
+      },
+      {
+        "id": "tracking_flags",
+        "match": {
+          "allOf": [
+            {
+              "regex": "\\bBools?\\s*\\("
+            },
+            {
+              "regex": "Implies\\s*\\("
+            },
+            {
+              "regex": "\\.check\\s*\\(\\s*[^)\\s]"
+            },
+            {
+              "regex": "unsat_core\\s*\\("
+            }
+          ]
+        },
+        "fileRegex": "\\.py$"
+      }
+    ]
+  }
+}
