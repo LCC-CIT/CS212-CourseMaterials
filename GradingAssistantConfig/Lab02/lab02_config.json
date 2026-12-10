@@ -155,8 +155,7 @@
           ]
         },
         "testCheck": {
-          "mode": "script",
-          "entry": "test_scheduler.py",
+          "mode": "pytest",
           "minTests": 5,
           "timeoutMs": 180000,
           "supportFiles": [
@@ -184,8 +183,7 @@
           ]
         },
         "testCheck": {
-          "mode": "script",
-          "entry": "test_scheduler.py",
+          "mode": "pytest",
           "minTests": 5,
           "timeoutMs": 180000,
           "supportFiles": [
@@ -213,8 +211,7 @@
           ]
         },
         "testCheck": {
-          "mode": "script",
-          "entry": "test_scheduler.py",
+          "mode": "pytest",
           "minTests": 5,
           "timeoutMs": 180000,
           "supportFiles": [
@@ -312,5 +309,8 @@
         "fileRegex": "\\.py$"
       }
     ]
+  },
+  "canvas": {
+    "assignmentId": 154463
   }
 }
