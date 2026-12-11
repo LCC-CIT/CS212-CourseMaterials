@@ -214,3 +214,4 @@ __marimo__/
 
 # Datasets downloaded for grading (GradingAssistant runCheck supportFiles)
 GradingAssistantConfig/*/grader_data/
+*.ods#
