@@ -1,6 +1,10 @@
 {
   "titleText": "Lab04",
-  "textReport": true,
+  "rubricName": "../../docs/Labs/Lab04-ClassifierEvaluation/CS212_Lab04_Rubric.ods",
+  "graderCell": "E1",
+  "codeReview": {
+    "groupCell": "B15"
+  },
   "runtimeCheck": "run_check",
   "execution": {
     "packages": [
@@ -11,11 +15,15 @@
   "mappings": [
     {
       "label": "Code review with \"Prod\" column completed",
+      "cell": "C6",
+      "commentCell": "E6",
       "type": "code_review",
       "maxScore": 2
     },
     {
       "label": "Developer’s name, any AI used and the date in comments in each file",
+      "cell": "C9",
+      "commentCell": "E9",
       "type": "developer_comments",
       "maxScore": 1,
       "require": [
@@ -32,13 +40,17 @@
       ]
     },
     {
-      "label": "Runs without errors with uv run",
+      "label": "Runs without errors",
+      "cell": "C10",
+      "commentCell": "E10",
       "type": "run_check",
       "maxScore": 2,
       "runId": "program"
     },
     {
       "label": "Follows Python coding conventions and best practices",
+      "cell": "C11",
+      "commentCell": "E11",
       "type": "lint",
       "maxScore": 2,
       "severity": "warnings",
@@ -46,78 +58,96 @@
     },
     {
       "label": "Uses the starter code to load the data with relative paths",
+      "cell": "C12",
+      "commentCell": "E12",
       "type": "feature",
-      "maxScore": 1,
+      "maxScore": 2,
       "featureId": "p_load",
       "failMsg": "Does not load the data with the starter code and a relative path"
     },
     {
       "label": "Uses a Pipeline with a TfidfVectorizer and a LogisticRegression, with steps named \"tfidf\" and \"clf\"",
+      "cell": "C13",
+      "commentCell": "E13",
       "type": "feature",
-      "maxScore": 2,
+      "maxScore": 3,
       "featureId": "p_pipeline",
       "failMsg": "No Pipeline with \"tfidf\" and \"clf\" steps"
     },
     {
-      "label": "Keeps the test data out of training and tuning (A: split by question; B: make_imbalanced on both sets; C: a validation set)",
-      "type": "feature",
-      "maxScore": 2,
-      "featureId": "p_split",
-      "failMsg": "The data is not split as the instructions say"
-    },
-    {
-      "label": "Baseline: prints a classification_report and a confusion_matrix (and the version's other measures)",
-      "type": "feature",
-      "maxScore": 2,
-      "featureId": "p_baseline",
-      "failMsg": "Baseline measures missing"
-    },
-    {
-      "label": "Experiments done and their results printed (A: features and top words; B: class_weight and macro F1; C: class_weight and thresholds)",
-      "type": "feature",
-      "maxScore": 3,
-      "featureId": "p_experiments",
-      "failMsg": "Experiments missing"
-    },
-    {
-      "label": "Uses GridSearchCV and prints the best settings and the cross-validation score",
-      "type": "feature",
-      "maxScore": 3,
-      "featureId": "p_grid",
-      "failMsg": "No grid search with the settings the instructions give"
-    },
-    {
-      "label": "Measures the tuned model with a classification_report and a confusion_matrix",
-      "type": "llm_check",
-      "maxScore": 2,
-      "partId": "program",
-      "include": [
-        "run"
-      ],
-      "criterion": "The tuned (best) model from the grid search is measured as the instructions for this version say, printing a classification_report and a confusion_matrix",
-      "guidance": "Version A: the accuracy of the tuned model on the wiki_csai test set, then the accuracy, classification_report and confusion_matrix for all of open_qa.jsonl. Version B: the report and matrix of the best model on the test set. Version C: one final run of the chosen model and threshold on the test set, with a report and matrix (models and thresholds compared on the validation set, not the test set). Full credit: done as described and printed. Partial credit: some of it, or measured on the wrong data. 0: not done. Suggest a score up to 2."
-    },
-    {
-      "label": "Error analysis: prints wrongly classified examples",
-      "type": "llm_check",
-      "maxScore": 2,
-      "partId": "program",
-      "include": [
-        "run"
-      ],
-      "criterion": "The program prints wrongly classified examples for error analysis, as the instructions for this version say",
-      "guidance": "Version A: five wiki_csai test answers the tuned model got wrong, with the true and predicted labels. Version B: five test messages from the Security department sent to another department, with the chosen department and original intent, and a count of the most common (intent, true department, predicted department) mistakes. Version C: five false negatives and five false positives from the test set. Full credit: done and printed. Partial credit: some of it. 0: none. Suggest a score up to 2."
-    },
-    {
       "label": "Comments answer the questions in each step, and the answers match the printed results",
+      "cell": "C14",
+      "commentCell": "E14",
       "type": "llm_check",
-      "maxScore": 4,
+      "maxScore": 5,
       "partId": "program",
       "include": [
         "run"
       ],
       "criterion": "Comments in the program answer the questions asked in each step of the instructions, and the answers agree with what the program prints",
-      "guidance": "Check each step of this version's instructions that asks a question, and whether a comment answers it sensibly. Use the program output, where given, to check that numbers quoted in the comments match. The accuracy itself is not graded. Full credit: every question answered with reasons that fit the results. Partial credit: some questions unanswered, or answers that are thin or contradict the output. 0: no answers. Suggest a score up to 4."
+      "guidance": "Check each step of this version's instructions that asks a question, and whether a comment answers it sensibly. Use the program output, where given, to check that numbers quoted in the comments match. The accuracy itself is not graded. Full credit: every question answered with reasons that fit the results. Partial credit: some questions unanswered, or answers that are thin or contradict the output. 0: no answers. Suggest a score up to 5."
+    },
+    {
+      "label": "Keeps the test data out of training and tuning (A: split by question; B: make_imbalanced on both sets; C: a validation set)",
+      "cell": "C16",
+      "commentCell": "E16",
+      "type": "feature",
+      "maxScore": 3,
+      "featureId": "p_split",
+      "failMsg": "The data is not split as the instructions say"
+    },
+    {
+      "label": "Baseline: prints a classification_report and a confusion_matrix (and the version's other measures)",
+      "cell": "C17",
+      "commentCell": "E17",
+      "type": "feature",
+      "maxScore": 3,
+      "featureId": "p_baseline",
+      "failMsg": "Baseline measures missing"
+    },
+    {
+      "label": "Experiments done and their results printed (A: features and top words; B: class_weight and macro F1; C: class_weight and thresholds)",
+      "cell": "C18",
+      "commentCell": "E18",
+      "type": "feature",
+      "maxScore": 6,
+      "featureId": "p_experiments",
+      "failMsg": "Experiments missing"
+    },
+    {
+      "label": "Uses GridSearchCV and prints the best settings and the cross-validation score",
+      "cell": "C19",
+      "commentCell": "E19",
+      "type": "feature",
+      "maxScore": 5,
+      "featureId": "p_grid",
+      "failMsg": "No grid search with the settings the instructions give"
+    },
+    {
+      "label": "Measures the tuned model with a classification_report and a confusion_matrix",
+      "cell": "C20",
+      "commentCell": "E20",
+      "type": "llm_check",
+      "maxScore": 3,
+      "partId": "program",
+      "include": [
+        "run"
+      ],
+      "criterion": "The tuned (best) model from the grid search is measured as the instructions for this version say, printing a classification_report and a confusion_matrix",
+      "guidance": "Version A: the accuracy of the tuned model on the wiki_csai test set, then the accuracy, classification_report and confusion_matrix for all of open_qa.jsonl. Version B: the report and matrix of the best model on the test set. Version C: one final run of the chosen model and threshold on the test set, with a report and matrix (models and thresholds compared on the validation set, not the test set). Full credit: done as described and printed. Partial credit: some of it, or measured on the wrong data. 0: not done. Suggest a score up to 3."
+    },
+    {
+      "label": "Error analysis: prints wrongly classified examples",
+      "cell": "C21",
+      "commentCell": "E21",
+      "type": "llm_check",
+      "maxScore": 3,
+      "partId": "program",
+      "include": [
+        "run"
+      ],
+      "criterion": "The program prints wrongly classified examples for error analysis, as the instructions for this version say",
+      "guidance": "Version A: five wiki_csai test answers the tuned model got wrong, with the true and predicted labels. Version B: five test messages from the Security department sent to another department, with the chosen department and original intent, and a count of the most common (intent, true department, predicted department) mistakes. Version C: five false negatives and five false positives from the test set. Full credit: done and printed. Partial credit: some of it. 0: none. Suggest a score up to 3."
     }
   ],
   "variations": {
@@ -1123,5 +1153,5 @@
       "C": "../../docs/Labs/Lab04-ClassifierEvaluation/GroupC/CS212_Lab04_Instructions_GroupC.md"
     }
   },
-  "_note": "No rubric spreadsheet exists yet for Lab 4, so this lab writes text reports (textReport: true); the rows and points follow CS212_CodeReviewForm-Lab04.docx and are placeholders until the rubric is made (then add rubricName and a cell/commentCell per row, and set textReport to false). The data each version reads is in grader_data/ (git-ignored; see GRADER_DATA.md). The program is found by lint.parts (filePattern per version), never fetch_data.py. llm_check rows use DeepSeek (sends student code, names redacted) and see the start of the program output (include: run). calibration points at the instructor solutions in the separate CS212-LabSolutions repo (cloned beside this one), generated there by Lab04/tools/make_calibration.py; never copy them into this repo."
+  "_note": "The rows follow CS212_Lab04_Rubric.ods (built from CS212_CodeReviewForm-Lab04.docx); its version letter is in B15, and rows 16-21 change their wording by version. The data each version reads is in grader_data/ (git-ignored; see GRADER_DATA.md). The program is found by lint.parts (filePattern per version), never fetch_data.py. llm_check rows use DeepSeek (sends student code, names redacted) and see the start of the program output (include: run). calibration points at the instructor solutions in the separate CS212-LabSolutions repo (cloned beside this one), generated there by Lab04/tools/make_calibration.py; never copy them into this repo."
 }
