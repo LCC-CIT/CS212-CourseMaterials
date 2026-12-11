@@ -39,7 +39,8 @@
         "Brian Bird"
       ],
       "ignoreFiles": [
-        "fetch_*.py"
+        "fetch_*.py",
+        "__init__.py"
       ]
     },
     {
@@ -219,12 +220,24 @@
                     "regex": "train_test_split\\s*\\("
                   },
                   {
-                    "regex": "make_samples\\s*\\([^)]*train",
-                    "label": "make_samples() for the training questions"
-                  },
-                  {
-                    "regex": "make_samples\\s*\\([^)]*test",
-                    "label": "make_samples() for the test questions"
+                    "anyOf": [
+                      {
+                        "allOf": [
+                          {
+                            "regex": "make_samples\\s*\\([^)]*train",
+                            "label": "make_samples() for the training questions"
+                          },
+                          {
+                            "regex": "make_samples\\s*\\([^)]*test",
+                            "label": "make_samples() for the test questions"
+                          }
+                        ]
+                      },
+                      {
+                        "regex": "train_test_split\\s*\\(\\s*(?:list\\s*\\(\\s*range\\b|\\w*(?:question|number|ids|idx|indices|index)\\w*\\s*,)",
+                        "label": "train_test_split() on the question numbers"
+                      }
+                    ]
                   }
                 ]
               }
@@ -242,8 +255,8 @@
                     "regex": "confusion_matrix\\s*\\("
                   },
                   {
-                    "regex": "accuracy_score\\s*\\(|\\.score\\s*\\(",
-                    "label": "the accuracy (accuracy_score() or .score())"
+                    "regex": "accuracy_score\\s*\\(|\\.score\\s*\\(|mean\\s*\\(\\s*[\\w.\\[\\]]+\\s*==",
+                    "label": "the accuracy (accuracy_score(), .score() or a mean of correct predictions)"
                   }
                 ]
               }
@@ -442,8 +455,8 @@
                     "regex": "confusion_matrix\\s*\\("
                   },
                   {
-                    "regex": "accuracy_score\\s*\\(|\\.score\\s*\\(",
-                    "label": "the accuracy (accuracy_score() or .score())"
+                    "regex": "accuracy_score\\s*\\(|\\.score\\s*\\(|mean\\s*\\(\\s*[\\w.\\[\\]]+\\s*==",
+                    "label": "the accuracy (accuracy_score(), .score() or a mean of correct predictions)"
                   },
                   {
                     "regex": "labels\\s*=\\s*DEPARTMENT_NAMES",
@@ -459,15 +472,47 @@
               "match": {
                 "allOf": [
                   {
-                    "regex": "class_weight\\s*=\\s*[\"']balanced[\"']",
-                    "label": "class_weight=\"balanced\""
+                    "anyOf": [
+                      {
+                        "regex": "class_weight\\s*=\\s*[\"']balanced[\"']",
+                        "label": "class_weight=\"balanced\""
+                      },
+                      {
+                        "allOf": [
+                          {
+                            "regex": "class_weight\\s*=\\s*[A-Za-z_]",
+                            "label": "class_weight= set from a variable"
+                          },
+                          {
+                            "regex": "=\\s*[\"']balanced[\"']",
+                            "label": "a variable holding \"balanced\""
+                          }
+                        ]
+                      }
+                    ]
                   },
                   {
-                    "regex": "f1_score\\s*\\("
-                  },
-                  {
-                    "regex": "average\\s*=\\s*[\"']macro[\"']",
-                    "label": "average=\"macro\""
+                    "anyOf": [
+                      {
+                        "allOf": [
+                          {
+                            "regex": "f1_score\\s*\\("
+                          },
+                          {
+                            "regex": "average\\s*=\\s*[\"']macro[\"']",
+                            "label": "average=\"macro\""
+                          }
+                        ]
+                      },
+                      {
+                        "regex": "[\"']f1_macro[\"']",
+                        "label": "scoring=\"f1_macro\""
+                      },
+                      {
+                        "regex": "classification_report\\s*\\(",
+                        "label": "classification_report() (its macro avg line)"
+                      }
+                    ]
                   }
                 ]
               }
