@@ -5,6 +5,9 @@
   "codeReview": {
     "groupCell": "B15"
   },
+  "canvas": {
+    "assignmentId": 154467
+  },
   "runtimeCheck": "run_check",
   "execution": {
     "packages": [
@@ -188,12 +191,20 @@
                     "regex": "Pipeline\\s*\\("
                   },
                   {
-                    "regex": "[\"']tfidf[\"']\\s*,\\s*TfidfVectorizer\\s*\\(",
-                    "label": "a \"tfidf\" step with TfidfVectorizer()"
+                    "regex": "\\(\\s*[\"']tfidf[\"']\\s*,",
+                    "label": "a \"tfidf\" step"
                   },
                   {
-                    "regex": "[\"']clf[\"']\\s*,\\s*LogisticRegression\\s*\\(",
-                    "label": "a \"clf\" step with LogisticRegression()"
+                    "regex": "TfidfVectorizer\\s*\\(",
+                    "label": "TfidfVectorizer()"
+                  },
+                  {
+                    "regex": "\\(\\s*[\"']clf[\"']\\s*,",
+                    "label": "a \"clf\" step"
+                  },
+                  {
+                    "regex": "LogisticRegression\\s*\\(",
+                    "label": "LogisticRegression()"
                   }
                 ]
               }
@@ -383,12 +394,20 @@
                     "regex": "Pipeline\\s*\\("
                   },
                   {
-                    "regex": "[\"']tfidf[\"']\\s*,\\s*TfidfVectorizer\\s*\\(",
-                    "label": "a \"tfidf\" step with TfidfVectorizer()"
+                    "regex": "\\(\\s*[\"']tfidf[\"']\\s*,",
+                    "label": "a \"tfidf\" step"
                   },
                   {
-                    "regex": "[\"']clf[\"']\\s*,\\s*LogisticRegression\\s*\\(",
-                    "label": "a \"clf\" step with LogisticRegression()"
+                    "regex": "TfidfVectorizer\\s*\\(",
+                    "label": "TfidfVectorizer()"
+                  },
+                  {
+                    "regex": "\\(\\s*[\"']clf[\"']\\s*,",
+                    "label": "a \"clf\" step"
+                  },
+                  {
+                    "regex": "LogisticRegression\\s*\\(",
+                    "label": "LogisticRegression()"
                   }
                 ]
               }
@@ -559,12 +578,20 @@
                     "regex": "Pipeline\\s*\\("
                   },
                   {
-                    "regex": "[\"']tfidf[\"']\\s*,\\s*TfidfVectorizer\\s*\\(",
-                    "label": "a \"tfidf\" step with TfidfVectorizer()"
+                    "regex": "\\(\\s*[\"']tfidf[\"']\\s*,",
+                    "label": "a \"tfidf\" step"
                   },
                   {
-                    "regex": "[\"']clf[\"']\\s*,\\s*LogisticRegression\\s*\\(",
-                    "label": "a \"clf\" step with LogisticRegression()"
+                    "regex": "TfidfVectorizer\\s*\\(",
+                    "label": "TfidfVectorizer()"
+                  },
+                  {
+                    "regex": "\\(\\s*[\"']clf[\"']\\s*,",
+                    "label": "a \"clf\" step"
+                  },
+                  {
+                    "regex": "LogisticRegression\\s*\\(",
+                    "label": "LogisticRegression()"
                   }
                 ]
               }
