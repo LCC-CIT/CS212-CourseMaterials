@@ -119,18 +119,27 @@
       "failMsg": "Experiments missing"
     },
     {
-      "label": "Uses GridSearchCV and prints the best settings and the cross-validation score",
+      "label": "Uses GridSearchCV with the settings the instructions give",
       "cell": "C19",
       "commentCell": "E19",
       "type": "feature",
-      "maxScore": 5,
+      "maxScore": 3,
       "featureId": "p_grid",
       "failMsg": "No grid search with the settings the instructions give"
     },
     {
-      "label": "Measures the tuned model with a classification_report and a confusion_matrix",
+      "label": "Prints the best settings and the cross-validation score",
       "cell": "C20",
       "commentCell": "E20",
+      "type": "feature",
+      "maxScore": 2,
+      "featureId": "p_grid_print",
+      "failMsg": "The best settings and the cross-validation score are not printed"
+    },
+    {
+      "label": "Measures the tuned model with a classification_report and a confusion_matrix",
+      "cell": "C21",
+      "commentCell": "E21",
       "type": "llm_check",
       "maxScore": 3,
       "partId": "program",
@@ -142,8 +151,8 @@
     },
     {
       "label": "Error analysis: prints wrongly classified examples",
-      "cell": "C21",
-      "commentCell": "E21",
+      "cell": "C22",
+      "commentCell": "E22",
       "type": "llm_check",
       "maxScore": 3,
       "partId": "program",
@@ -311,14 +320,6 @@
                     "regex": "GridSearchCV\\s*\\("
                   },
                   {
-                    "regex": "best_params_",
-                    "label": "best_params_"
-                  },
-                  {
-                    "regex": "best_score_|cv_results_",
-                    "label": "best_score_"
-                  },
-                  {
                     "regex": "tfidf__ngram_range",
                     "label": "tfidf__ngram_range"
                   },
@@ -333,6 +334,26 @@
                   {
                     "regex": "cv\\s*=\\s*5\\b",
                     "label": "cv=5"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_grid_print",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "GridSearchCV\\s*\\("
+                  },
+                  {
+                    "regex": "best_params_",
+                    "label": "best_params_"
+                  },
+                  {
+                    "regex": "best_score_|cv_results_",
+                    "label": "best_score_ or cv_results_"
                   }
                 ]
               }
@@ -527,14 +548,6 @@
                     "regex": "GridSearchCV\\s*\\("
                   },
                   {
-                    "regex": "best_params_",
-                    "label": "best_params_"
-                  },
-                  {
-                    "regex": "best_score_|cv_results_",
-                    "label": "best_score_"
-                  },
-                  {
                     "regex": "tfidf__ngram_range",
                     "label": "tfidf__ngram_range"
                   },
@@ -553,6 +566,26 @@
                   {
                     "regex": "scoring\\s*=\\s*[\"']f1_macro[\"']",
                     "label": "scoring=\"f1_macro\""
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_grid_print",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "GridSearchCV\\s*\\("
+                  },
+                  {
+                    "regex": "best_params_",
+                    "label": "best_params_"
+                  },
+                  {
+                    "regex": "best_score_|cv_results_",
+                    "label": "best_score_ or cv_results_"
                   }
                 ]
               }
@@ -725,14 +758,6 @@
                     "regex": "GridSearchCV\\s*\\("
                   },
                   {
-                    "regex": "best_params_",
-                    "label": "best_params_"
-                  },
-                  {
-                    "regex": "best_score_|cv_results_",
-                    "label": "best_score_"
-                  },
-                  {
                     "regex": "tfidf__ngram_range",
                     "label": "tfidf__ngram_range"
                   },
@@ -755,6 +780,26 @@
                   {
                     "regex": "clf__class_weight",
                     "label": "clf__class_weight"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "p_grid_print",
+              "fileRegex": "^(?!(.*/)?fetch_data\\.py$).*\\.py$",
+              "sameFile": true,
+              "match": {
+                "allOf": [
+                  {
+                    "regex": "GridSearchCV\\s*\\("
+                  },
+                  {
+                    "regex": "best_params_",
+                    "label": "best_params_"
+                  },
+                  {
+                    "regex": "best_score_|cv_results_",
+                    "label": "best_score_ or cv_results_"
                   }
                 ]
               }
@@ -1225,5 +1270,5 @@
       "C": "../../docs/Labs/Lab04-ClassifierEvaluation/GroupC/CS212_Lab04_Instructions_GroupC.md"
     }
   },
-  "_note": "The rows follow CS212_Lab04_Rubric.ods (built from CS212_CodeReviewForm-Lab04.docx); its version letter is in B15, and rows 16-21 change their wording by version. The data each version reads is in grader_data/ (git-ignored; see GRADER_DATA.md). The program is found by lint.parts (filePattern per version), never fetch_data.py. llm_check rows use DeepSeek (sends student code, names redacted) and see the start of the program output (include: run). calibration points at the instructor solutions in the separate CS212-LabSolutions repo (cloned beside this one), generated there by Lab04/tools/make_calibration.py; never copy them into this repo."
+  "_note": "The rows follow CS212_Lab04_Rubric.ods (built from CS212_CodeReviewForm-Lab04.docx); its version letter is in B15, and rows 16-19, 21 and 22 change their wording by version (row 20, printing the grid search's results, is the same for all). The data each version reads is in grader_data/ (git-ignored; see GRADER_DATA.md). The program is found by lint.parts (filePattern per version), never fetch_data.py. llm_check rows use DeepSeek (sends student code, names redacted) and see the start of the program output (include: run). calibration points at the instructor solutions in the separate CS212-LabSolutions repo (cloned beside this one), generated there by Lab04/tools/make_calibration.py; never copy them into this repo."
 }
